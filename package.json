@@ -29,6 +29,9 @@
     "vitest": "^5.1.2"
   },
   "overrides": {
-    "browserslist": "^4.28.7"
+    "browserslist": "^4.28.7",
+    "webdav": {
+      "minimatch": "^11.0.12"
+    }
   }
 }
