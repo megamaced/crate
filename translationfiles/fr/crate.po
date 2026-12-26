@@ -14,370 +14,370 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 #. TRANSLATORS: %1$s is a field's name as the API spells it, %2$s its maximum length
 #: lib/Dto/MediaItemData.php:106
 #, php-format
 msgid "%1$s exceeds %2$s characters"
-msgstr ""
+msgstr "%1$s dépasse %2$s caractères"
 
 #. TRANSLATORS: %1$s is a field's name as the import spells it, %2$s its maximum length
 #: lib/Service/ImportService.php:1192
 #, php-format
 msgid "%1$s exceeds %2$s chars"
-msgstr ""
+msgstr "%1$s dépasse %2$s caractères"
 
 #: src/utils/categoryFormats.js:48
 msgid "%n album"
 msgid_plural "%n albums"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n album"
+msgstr[1] "%n albums"
 
 #: src/utils/categoryFormats.js:52
 msgid "%n book"
 msgid_plural "%n books"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n livre"
+msgstr[1] "%n livres"
 
 #: src/utils/categoryFormats.js:56
 msgid "%n comic"
 msgid_plural "%n comics"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n BD"
+msgstr[1] "%n BD"
 
 #. TRANSLATORS src/components/ImportModal.vue:280
 msgid "%n could not be matched."
 msgid_plural "%n could not be matched."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n n'a pas pu être associé."
+msgstr[1] "%n n'ont pas pu être associés."
 
 #: src/utils/categoryFormats.js:50
 msgid "%n film"
 msgid_plural "%n films"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n film"
+msgstr[1] "%n films"
 
 #: src/utils/categoryFormats.js:54
 msgid "%n game"
 msgid_plural "%n games"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n jeu"
+msgstr[1] "%n jeux"
 
 #. TRANSLATORS src/components/ImportModal.vue:319
 msgid "%n had no listing."
 msgid_plural "%n had no listing."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n n'a pas trouvé d'annonce."
+msgstr[1] "%n n'ont pas trouvé d'annonce."
 
 #: src/utils/categoryFormats.js:58
 msgid "%n item"
 msgid_plural "%n items"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n élément"
+msgstr[1] "%n éléments"
 
 #. TRANSLATORS src/components/ImportModal.vue:181
 msgid "%n row in file."
 msgid_plural "%n rows in file."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n ligne dans le fichier."
+msgstr[1] "%n lignes dans le fichier."
 
 #: src/utils/rating.js:15
 msgid "%n star"
 msgid_plural "%n stars"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n étoile"
+msgstr[1] "%n étoiles"
 
 #. TRANSLATORS: %s is the field's name as the API spells it (title, artist, format)
 #: lib/Dto/MediaItemData.php:96
 #, php-format
 msgid "%s is required"
-msgstr ""
+msgstr "%s est requis"
 
 msgid "(Discogs for music; PriceCharting loose / CIB / new for games and comics)"
-msgstr ""
+msgstr "(Discogs pour la musique ; PriceCharting sans boîte / complet / neuf pour les jeux et les BD)"
 
 msgid "(Discogs lowest price, currency, fetched date)"
-msgstr ""
+msgstr "(Prix le plus bas Discogs, devise, date de récupération)"
 
 #. TRANSLATORS: loose, CIB (complete in box) and new are the conditions PriceCharting prices a game or comic in
 msgid "(PriceCharting loose / CIB / new in USD, fetched date)"
-msgstr ""
+msgstr "(PriceCharting sans boîte / complet / neuf en USD, date de récupération)"
 
 #. TRANSLATORS src/components/ExportModal.vue:125
 msgid "(purchase price + currency you entered)"
-msgstr ""
+msgstr "(prix d'achat + devise saisis)"
 
 msgid "(saved — paste a new one to replace)"
-msgstr ""
+msgstr "(enregistré — collez-en un nouveau pour remplacer)"
 
 #: src/utils/categoryFormats.js:179
 msgid "12\" Single"
-msgstr ""
+msgstr "Single 12\""
 
 #: src/utils/categoryFormats.js:193
 msgid "4-Track Cartridge"
-msgstr ""
+msgstr "Cartouche 4 pistes"
 
 #: src/utils/categoryFormats.js:177
 msgid "7\" Single"
-msgstr ""
+msgstr "Single 7\""
 
 #: lib/Service/ImportService.php:639
 #, php-format
 msgid "A cell holds more than %s characters, the most a spreadsheet cell can hold. Shorten it, or import the collection as CSV."
-msgstr ""
+msgstr "Une cellule contient plus de %s caractères, le maximum qu'une cellule de tableur peut contenir. Raccourcissez-la ou importez la collection en CSV."
 
 #. TRANSLATORS src/components/PlaylistsView.vue:121
 msgid "A short description"
-msgstr ""
+msgstr "Une courte description"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:260
 msgid "API keys"
-msgstr ""
+msgstr "Clés API"
 
 msgid "About the Author"
-msgstr ""
+msgstr "À propos de l'auteur"
 
 msgid "About the Director"
-msgstr ""
+msgstr "À propos du réalisateur"
 
 msgid "About {artist}"
-msgstr ""
+msgstr "À propos de {artist}"
 
 #. TRANSLATORS src/components/ShareCollectionModal.vue:40
 msgid "Access"
-msgstr ""
+msgstr "Accès"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:100
 msgid "Add a ComicVine API key under API keys to enable enrichment."
-msgstr ""
+msgstr "Ajoutez une clé API ComicVine sous Clés API pour activer l'enrichissement."
 
 #. TRANSLATORS src/components/SettingsPanel.vue:142
 msgid "Add a Discogs API key under API keys to enable enrichment."
-msgstr ""
+msgstr "Ajoutez une clé API Discogs sous Clés API pour activer l'enrichissement."
 
 #. TRANSLATORS src/components/SettingsPanel.vue:249
 msgid "Add a Discogs or PriceCharting API key to enable market rates."
-msgstr ""
+msgstr "Ajoutez une clé API Discogs ou PriceCharting pour activer les valeurs marchandes."
 
 #. TRANSLATORS src/components/SettingsPanel.vue:128
 msgid "Add a RAWG API key under API keys to enable enrichment."
-msgstr ""
+msgstr "Ajoutez une clé API RAWG sous Clés API pour activer l'enrichissement."
 
 #. TRANSLATORS src/components/SettingsPanel.vue:114
 msgid "Add a TMDB API key under API keys to enable enrichment."
-msgstr ""
+msgstr "Ajoutez une clé API TMDB sous Clés API pour activer l'enrichissement."
 
 msgid "Add album"
-msgstr ""
+msgstr "Ajouter un album"
 
 msgid "Add book"
-msgstr ""
+msgstr "Ajouter un livre"
 
 msgid "Add comic"
-msgstr ""
+msgstr "Ajouter une BD"
 
 msgid "Add film"
-msgstr ""
+msgstr "Ajouter un film"
 
 msgid "Add game"
-msgstr ""
+msgstr "Ajouter un jeu"
 
 #. TRANSLATORS src/components/CollectionView.vue:157
 msgid "Add item"
-msgstr ""
+msgstr "Ajouter un élément"
 
 msgid "Add to collection"
-msgstr ""
+msgstr "Ajouter à la collection"
 
 #. TRANSLATORS src/components/AddToPlaylistModal.vue:10
 #. TRANSLATORS src/components/ItemDetailView.vue:64
 msgid "Add to playlist"
-msgstr ""
+msgstr "Ajouter à la playlist"
 
 msgid "Add to whose collection?"
-msgstr ""
+msgstr "Ajouter à la collection de qui ?"
 
 #. TRANSLATORS src/components/HomeView.vue:20
 msgid "Add your first record"
-msgstr ""
+msgstr "Ajoutez votre premier disque"
 
 #. TRANSLATORS src/components/ImportModal.vue:307
 msgid "Add your key in Settings to enrich artwork and metadata."
-msgstr ""
+msgstr "Ajoutez votre clé dans Paramètres pour enrichir les illustrations et les métadonnées."
 
 msgid "Add {title} to your wishlist"
-msgstr ""
+msgstr "Ajouter {title} à votre liste de souhaits"
 
 #. TRANSLATORS src/components/AddEditModal.vue:286
 msgid "Additional photos"
-msgstr ""
+msgstr "Photos supplémentaires"
 
 msgid "Album"
-msgstr ""
+msgstr "Album"
 
 #: src/utils/categoryFormats.js:288
 msgid "Album / Title"
-msgstr ""
+msgstr "Album / Titre"
 
 msgid "Album A–Z"
-msgstr ""
+msgstr "Album A–Z"
 
 msgid "Album Z–A"
-msgstr ""
+msgstr "Album Z–A"
 
 #: lib/Controller/ShareController.php:99 lib/Controller/ShareController.php:111
 msgid "Album not found"
-msgstr ""
+msgstr "Album introuvable"
 
 msgid "Album of the Day"
-msgstr ""
+msgstr "Album du jour"
 
 #. TRANSLATORS filter chip that shows every format; {count} is how many items there are (src/components/CollectionView.vue:213)
 msgid "All ({count})"
-msgstr ""
+msgstr "Tous ({count})"
 
 #. TRANSLATORS src/components/ExportModal.vue:43
 msgid "All categories"
-msgstr ""
+msgstr "Toutes les catégories"
 
 #. TRANSLATORS src/components/ExportModal.vue:70
 msgid "All items"
-msgstr ""
+msgstr "Tous les éléments"
 
 #. TRANSLATORS src/components/ShareCollectionModal.vue:46
 #. TRANSLATORS src/components/ShareModal.vue:32
 msgid "Allow adding & editing (read/write)"
-msgstr ""
+msgstr "Autoriser l'ajout et la modification (lecture/écriture)"
 
 msgid "Already shared"
-msgstr ""
+msgstr "Déjà partagé"
 
 #: lib/Service/ShareService.php:46 lib/Service/ShareService.php:83
 msgid "Already shared with this user."
-msgstr ""
+msgstr "Déjà partagé avec cet utilisateur."
 
 #. TRANSLATORS src/components/SettingsPanel.vue:173
 msgid "Also suggest things you don't own yet, from the same service that enriched the item — Discogs for music, TMDB for films, Open Library for books, RAWG for games. Only enriched items can have these, since suggestions are looked up by the ID enrichment stores. Results are cached, so re-opening an item won't re-query the service. Comics aren't covered: ComicVine publishes no similarity data."
-msgstr ""
+msgstr "Propose également des éléments que vous ne possédez pas encore, issus du même service qui a enrichi l'élément — Discogs pour la musique, TMDB pour les films, Open Library pour les livres, RAWG pour les jeux. Seuls les éléments enrichis peuvent en avoir, car les suggestions sont recherchées par l'ID enregistré lors de l'enrichissement. Les résultats sont mis en cache, donc rouvrir un élément n'interrogera pas à nouveau le service. Les BD ne sont pas couvertes : ComicVine ne publie aucune donnée de similarité."
 
 msgid "An enrichment or market-value fetch is still running. Leaving the page will stop it."
-msgstr ""
+msgstr "Une récupération d'enrichissement ou de valeur marchande est toujours en cours. Quitter la page l'arrêtera."
 
 #: src/main.js:18
 msgid "An unexpected error occurred."
-msgstr ""
+msgstr "Une erreur inattendue s'est produite."
 
 #. TRANSLATORS: a comic published once a year alongside the regular series
 #: src/utils/categoryFormats.js:216
 msgid "Annual"
-msgstr ""
+msgstr "Annuel"
 
 #. TRANSLATORS src/components/CollectionView.vue:196
 msgid "Any genre ({count})"
-msgstr ""
+msgstr "Tous les genres ({count})"
 
 #. TRANSLATORS src/components/CollectionView.vue:178
 msgid "Any year ({count})"
-msgstr ""
+msgstr "Toutes les années ({count})"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:47
 msgid "Applies to Music (Discogs), Films (TMDB), Books (Open Library — no key needed), Games (RAWG), and Comics (ComicVine). Requires the relevant API key to be configured."
-msgstr ""
+msgstr "S'applique à Musique (Discogs), Films (TMDB), Livres (Open Library — aucune clé requise), Jeux (RAWG) et BD (ComicVine). Nécessite que la clé API correspondante soit configurée."
 
 #: src/utils/categoryFormats.js:287
 msgid "Artist"
-msgstr ""
+msgstr "Artiste"
 
 msgid "Artist A–Z"
-msgstr ""
+msgstr "Artiste A–Z"
 
 msgid "Artist Z–A"
-msgstr ""
+msgstr "Artiste Z–A"
 
 #. TRANSLATORS src/components/AddEditModal.vue:229
 msgid "Artwork"
-msgstr ""
+msgstr "Illustration"
 
 msgid "Artwork upload failed"
-msgstr ""
+msgstr "Échec du téléversement de l'illustration"
 
 #: lib/Controller/SettingsController.php:288
 msgid "At least one category must remain visible."
-msgstr ""
+msgstr "Au moins une catégorie doit rester visible."
 
 #: src/utils/categoryFormats.js:155
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 #: src/utils/categoryFormats.js:209
 msgid "Audiobook CD"
-msgstr ""
+msgstr "Livre audio CD"
 
 #: src/utils/categoryFormats.js:211
 msgid "Audiobook Cassette"
-msgstr ""
+msgstr "Livre audio cassette"
 
 #: src/utils/categoryFormats.js:266
 msgid "Author"
-msgstr ""
+msgstr "Auteur"
 
 msgid "Author A–Z"
-msgstr ""
+msgstr "Auteur A–Z"
 
 msgid "Author Z–A"
-msgstr ""
+msgstr "Auteur Z–A"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:44
 msgid "Auto-enrich items when opening them"
-msgstr ""
+msgstr "Enrichir automatiquement les éléments à l'ouverture"
 
 #. TRANSLATORS heading over the setting that enriches items without being asked (src/components/SettingsPanel.vue:41)
 msgid "Automatic"
-msgstr ""
+msgstr "Automatique"
 
 #. TRANSLATORS src/components/ImportModal.vue:225
 #. TRANSLATORS src/components/ItemDetailView.vue:12
 #. TRANSLATORS src/components/PlaylistDetailView.vue:10
 msgid "Back"
-msgstr ""
+msgstr "Retour"
 
 #: src/utils/categoryFormats.js:262 src/utils/categoryFormats.js:276
 #: src/utils/categoryFormats.js:283 src/utils/categoryFormats.js:291
 msgid "Barcode"
-msgstr ""
+msgstr "Code-barres"
 
 #: lib/Service/ShareService.php:356
 msgid "Book"
-msgstr ""
+msgstr "Livre"
 
 msgid "Book metadata, covers and author bios via the {linkStart}Open Library API{linkEnd}. No API key is required."
-msgstr ""
+msgstr "Métadonnées, couvertures et biographies d'auteurs des livres via l'{linkStart}API Open Library{linkEnd}. Aucune clé API n'est requise."
 
 #: lib/Controller/OpenLibraryController.php:53
 msgid "Book not found for ISBN"
-msgstr ""
+msgstr "Livre introuvable pour cet ISBN"
 
 msgid "Book of the Day"
-msgstr ""
+msgstr "Livre du jour"
 
 #: src/utils/categoryFormats.js:17
 msgid "Books"
-msgstr ""
+msgstr "Livres"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:80
 msgid "By category"
-msgstr ""
+msgstr "Par catégorie"
 
 #. TRANSLATORS short for "complete in box": market price with the original box and manual (src/components/ItemDetailView.vue:194)
 msgid "CIB"
-msgstr ""
+msgstr "Complet"
 
 #. TRANSLATORS src/components/ShareModal.vue:63
 #. TRANSLATORS src/components/SharedByMeView.vue:41
 msgid "Can edit"
-msgstr ""
+msgstr "Modification autorisée"
 
 #. TRANSLATORS src/App.vue:236
 #. TRANSLATORS src/components/AddEditModal.vue:317
@@ -388,152 +388,152 @@ msgstr ""
 #. TRANSLATORS src/components/PlaylistsView.vue:132
 #. TRANSLATORS src/components/SettingsPanel.vue:394
 msgid "Cancel"
-msgstr ""
+msgstr "Annuler"
 
 #: lib/Service/ShareService.php:411
 msgid "Cannot share with that user."
-msgstr ""
+msgstr "Impossible de partager avec cet utilisateur."
 
 #. TRANSLATORS src/components/CollectionView.vue:88
 msgid "Card view"
-msgstr ""
+msgstr "Vue en cartes"
 
 #: src/utils/categoryFormats.js:189
 msgid "Cassette"
-msgstr ""
+msgstr "Cassette"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:16
 msgid "Categories"
-msgstr ""
+msgstr "Catégories"
 
 #. TRANSLATORS src/components/AddEditModal.vue:25
 #. TRANSLATORS src/components/ExportModal.vue:17
 #. TRANSLATORS src/components/ImportModal.vue:29
 msgid "Category"
-msgstr ""
+msgstr "Catégorie"
 
 #: lib/Service/ShareService.php:154
 msgid "Category already shared with this user."
-msgstr ""
+msgstr "Catégorie déjà partagée avec cet utilisateur."
 
 #: lib/Service/ImportService.php:632
 #, php-format
 msgid "Cell %1$s holds more than %2$s characters, the most a spreadsheet cell can hold. Shorten it, or import the collection as CSV."
-msgstr ""
+msgstr "La cellule %1$s contient plus de %2$s caractères, le maximum qu'une cellule de tableur peut contenir. Raccourcissez-la ou importez la collection en CSV."
 
 #. TRANSLATORS button to pick a different user to share with (src/components/ShareCollectionModal.vue:65)
 msgid "Change"
-msgstr ""
+msgstr "Changer"
 
 #. TRANSLATORS src/components/CollectionView.vue:230
 msgid "Clear filters"
-msgstr ""
+msgstr "Effacer les filtres"
 
 #. TRANSLATORS src/components/ImportModal.vue:69
 msgid "Click or drag a CSV / XLSX file here"
-msgstr ""
+msgstr "Cliquez ou glissez un fichier CSV / XLSX ici"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:375
 #. TRANSLATORS src/components/ShareCollectionModal.vue:95
 msgid "Close"
-msgstr ""
+msgstr "Fermer"
 
 #. TRANSLATORS: comics collected into one volume (trade paperbacks, omnibuses…)
 #: src/utils/categoryFormats.js:160
 msgid "Collected"
-msgstr ""
+msgstr "Recueils"
 
 #. TRANSLATORS tab listing the items the user owns, next to the Wanted tab (src/components/CollectionView.vue:115)
 msgid "Collection"
-msgstr ""
+msgstr "Collection"
 
 #. TRANSLATORS src/components/ExportModal.vue:56
 msgid "Collection (owned)"
-msgstr ""
+msgstr "Collection (possédés)"
 
 #. TRANSLATORS src/components/CollectionView.vue:108
 msgid "Collection or Wanted"
-msgstr ""
+msgstr "Collection ou Souhaités"
 
 msgid "Collection wiped."
-msgstr ""
+msgstr "Collection effacée."
 
 #: lib/Service/ShareService.php:358 src/utils/categoryFormats.js:207
 msgid "Comic"
-msgstr ""
+msgstr "BD"
 
 msgid "Comic of the Day"
-msgstr ""
+msgstr "BD du jour"
 
 msgid "Comic volume metadata, artwork, genres and descriptions via the {linkStart}ComicVine API{linkEnd}."
-msgstr ""
+msgstr "Métadonnées, illustrations, genres et descriptions des volumes de BD via l'{linkStart}API ComicVine{linkEnd}."
 
 #. TRANSLATORS src/components/SettingsPanel.vue:317
 msgid "ComicVine API key"
-msgstr ""
+msgstr "Clé API ComicVine"
 
 msgid "ComicVine key"
-msgstr ""
+msgstr "Clé ComicVine"
 
 #: src/utils/categoryFormats.js:21
 msgid "Comics"
-msgstr ""
+msgstr "BD"
 
 #: src/utils/categoryFormats.js:229
 msgid "Compendium"
-msgstr ""
+msgstr "Compendium"
 
 #. TRANSLATORS src/components/AddEditModal.vue:223
 msgid "Condition, purchase details, thoughts…"
-msgstr ""
+msgstr "État, détails d'achat, remarques…"
 
 #: lib/Service/EnrichmentService.php:136
 msgid "Could not fetch film from TMDB. Check your token."
-msgstr ""
+msgstr "Impossible de récupérer le film depuis TMDB. Vérifiez votre jeton."
 
 #: lib/Service/EnrichmentService.php:221
 msgid "Could not fetch game from RAWG. Check your API key."
-msgstr ""
+msgstr "Impossible de récupérer le jeu depuis RAWG. Vérifiez votre clé API."
 
 #: lib/Service/EnrichmentService.php:95
 msgid "Could not fetch release from Discogs. Check your token."
-msgstr ""
+msgstr "Impossible de récupérer l'édition depuis Discogs. Vérifiez votre jeton."
 
 #: lib/Service/EnrichmentService.php:169
 msgid "Could not fetch this book from Open Library."
-msgstr ""
+msgstr "Impossible de récupérer ce livre depuis Open Library."
 
 #: lib/Service/EnrichmentService.php:250
 msgid "Could not fetch volume from ComicVine. Check your API key."
-msgstr ""
+msgstr "Impossible de récupérer le volume depuis ComicVine. Vérifiez votre clé API."
 
 #: lib/Service/ImportService.php:497
 msgid "Could not open spreadsheet file"
-msgstr ""
+msgstr "Impossible d'ouvrir le fichier tableur"
 
 #: lib/Controller/ImportController.php:185 lib/Service/ImportService.php:421
 msgid "Could not read file"
-msgstr ""
+msgstr "Impossible de lire le fichier"
 
 #: lib/Service/ImportService.php:512 lib/Service/ImportService.php:655
 msgid "Could not read worksheet from spreadsheet"
-msgstr ""
+msgstr "Impossible de lire la feuille du tableur"
 
 msgid "Couldn't fetch full details from {provider} — using the search result."
-msgstr ""
+msgstr "Impossible de récupérer tous les détails depuis {provider} — utilisation du résultat de recherche."
 
 msgid "Couldn’t fetch enrichment data"
-msgstr ""
+msgstr "Impossible de récupérer les données d'enrichissement"
 
 msgid "Couldn’t refresh market value"
-msgstr ""
+msgstr "Impossible d'actualiser la valeur marchande"
 
 msgid "Couldn’t remove enrichment data"
-msgstr ""
+msgstr "Impossible de supprimer les données d'enrichissement"
 
 #: lib/Activity/Filter.php:27 lib/Activity/Setting.php:35
 msgid "Crate"
-msgstr ""
+msgstr "Crate"
 
 msgid ""
 "Crate is a personal physical media catalogue for Nextcloud — browse and manage your music, films, books, games and comics in one place, with everything stored on your own server.\n"
@@ -543,44 +543,44 @@ msgid ""
 "Owned vs. wanted, star ratings, playlists, sharing with other Nextcloud users, full CSV and XLSX import / export. There's a native Android companion at https://github.com/megamaced/crate-android.\n"
 "\n"
 "Crate uses Weblate for community translations, with free hosting provided through its Libre plan. Help translate the web and Android apps at https://hosted.weblate.org/projects/crate/."
-msgstr ""
+msgstr "Crate est un catalogue personnel de médias physiques pour Nextcloud — parcourez et gérez votre musique, vos films, vos livres, vos jeux et vos BD au même endroit, avec tout stocké sur votre propre serveur.\n\nAjoutez des éléments manuellement ou par scan de code-barres. Récupérez automatiquement des métadonnées riches depuis Discogs (musique), TMDB (films), Open Library (livres), RAWG (jeux) et ComicVine (BD). Suivez les valeurs marchandes de Discogs et PriceCharting en regard de ce que vous avez payé à l'origine. Joignez la jaquette ainsi que deux photos personnelles supplémentaires par élément (tickets, notes de pochette, photos du disque).\n\nPossédés et souhaités, notes par étoiles, playlists, partage avec d'autres utilisateurs Nextcloud, import / export complet CSV et XLSX. Une application Android native accompagne le tout : https://github.com/megamaced/crate-android.\n\nCrate utilise Weblate pour les traductions communautaires, avec un hébergement gratuit fourni via son offre Libre. Aidez à traduire les applications web et Android sur https://hosted.weblate.org/projects/crate/."
 
 #: lib/Activity/Setting.php:25
 msgid "Crate media collection changes"
-msgstr ""
+msgstr "Modifications de la collection de médias Crate"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:10
 msgid "Crate settings"
-msgstr ""
+msgstr "Paramètres de Crate"
 
 #: lib/Search/Provider.php:34
 msgid "Crate — Physical Media"
-msgstr ""
+msgstr "Crate — Médias physiques"
 
 #. TRANSLATORS src/components/PlaylistsView.vue:141
 msgid "Create"
-msgstr ""
+msgstr "Créer"
 
 #. TRANSLATORS src/components/AddToPlaylistModal.vue:74
 msgid "Create & add"
-msgstr ""
+msgstr "Créer et ajouter"
 
 #. TRANSLATORS src/components/PlaylistsView.vue:35
 msgid "Create a playlist"
-msgstr ""
+msgstr "Créer une playlist"
 
 #. TRANSLATORS src/components/AddToPlaylistModal.vue:73
 #. TRANSLATORS src/components/PlaylistsView.vue:140
 msgid "Creating…"
-msgstr ""
+msgstr "Création…"
 
 #. TRANSLATORS src/components/AddEditModal.vue:193
 msgid "Currency"
-msgstr ""
+msgstr "Devise"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:352
 msgid "Danger zone"
-msgstr ""
+msgstr "Zone de danger"
 
 #. TRANSLATORS src/App.vue:242
 #. TRANSLATORS src/components/CollectionView.vue:371
@@ -588,626 +588,626 @@ msgstr ""
 #. TRANSLATORS src/components/PlaylistDetailView.vue:198
 #. TRANSLATORS src/components/PlaylistsView.vue:89
 msgid "Delete"
-msgstr ""
+msgstr "Supprimer"
 
 #. TRANSLATORS src/App.vue:226
 msgid "Delete item"
-msgstr ""
+msgstr "Supprimer l'élément"
 
 #. TRANSLATORS src/components/PlaylistDetailView.vue:37
 #. TRANSLATORS src/components/PlaylistDetailView.vue:182
 #. TRANSLATORS src/components/PlaylistsView.vue:198
 msgid "Delete playlist"
-msgstr ""
+msgstr "Supprimer la playlist"
 
 #. TRANSLATORS src/components/CollectionView.vue:368
 msgid "Delete {item}"
-msgstr ""
+msgstr "Supprimer {item}"
 
 #. TRANSLATORS: {item} is the artist and title of the item being deleted, shown in bold
 msgid "Delete {item}? This cannot be undone."
-msgstr ""
+msgstr "Supprimer {item} ? Cette action est irréversible."
 
 #. TRANSLATORS src/components/PlaylistsView.vue:86
 msgid "Delete {name}"
-msgstr ""
+msgstr "Supprimer {name}"
 
 #. TRANSLATORS: {name} is the name of the playlist being deleted, shown in bold
 msgid "Delete {name}? The albums in it won't be deleted."
-msgstr ""
+msgstr "Supprimer {name} ? Les albums qu'elle contient ne seront pas supprimés."
 
 #. TRANSLATORS: {name} is the name of the playlist being deleted, shown in bold
 msgid "Delete {name}? The items in it won't be deleted."
-msgstr ""
+msgstr "Supprimer {name} ? Les éléments qu'elle contient ne seront pas supprimés."
 
 msgid "Description"
-msgstr ""
+msgstr "Description"
 
 #. TRANSLATORS src/components/PlaylistDetailView.vue:150
 #. TRANSLATORS src/components/PlaylistsView.vue:116
 msgid "Description (optional)"
-msgstr ""
+msgstr "Description (facultative)"
 
 #: src/utils/categoryFormats.js:273
 msgid "Developer"
-msgstr ""
+msgstr "Développeur"
 
 msgid "Developer A–Z"
-msgstr ""
+msgstr "Développeur A–Z"
 
 msgid "Developer Z–A"
-msgstr ""
+msgstr "Développeur Z–A"
 
 #: src/utils/categoryFormats.js:259
 msgid "Director"
-msgstr ""
+msgstr "Réalisateur"
 
 msgid "Director A–Z"
-msgstr ""
+msgstr "Réalisateur A–Z"
 
 msgid "Director Z–A"
-msgstr ""
+msgstr "Réalisateur Z–A"
 
 #: src/utils/categoryFormats.js:148
 msgid "Disc"
-msgstr ""
+msgstr "Disque"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:266
 msgid "Discogs personal access token"
-msgstr ""
+msgstr "Jeton d'accès personnel Discogs"
 
 #: lib/Service/EnrichmentService.php:111
 msgid "Discogs rate limit exceeded. The queue will retry automatically."
-msgstr ""
+msgstr "Limite de requêtes Discogs dépassée. La file d'attente réessaiera automatiquement."
 
 #: lib/Controller/MediaController.php:517
 msgid "Discogs rate limit exceeded. Try again shortly."
-msgstr ""
+msgstr "Limite de requêtes Discogs dépassée. Réessayez dans un instant."
 
 msgid "Discogs token"
-msgstr ""
+msgstr "Jeton Discogs"
 
 #. TRANSLATORS heading over the setting for the currency prices are shown in (src/components/SettingsPanel.vue:194)
 msgid "Display"
-msgstr ""
+msgstr "Affichage"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:197
 msgid "Display currency"
-msgstr ""
+msgstr "Devise d'affichage"
 
 #. TRANSLATORS src/components/ImportModal.vue:342
 msgid "Done"
-msgstr ""
+msgstr "Terminé"
 
 #. TRANSLATORS src/components/ExportModal.vue:163
 msgid "Download"
-msgstr ""
+msgstr "Télécharger"
 
 msgid "Earlier this month"
-msgstr ""
+msgstr "Plus tôt ce mois-ci"
 
 msgid "Earlier this week"
-msgstr ""
+msgstr "Plus tôt cette semaine"
 
 msgid "Earlier this year"
-msgstr ""
+msgstr "Plus tôt cette année"
 
 #. TRANSLATORS src/components/CollectionView.vue:363
 #. TRANSLATORS src/components/ItemDetailView.vue:78
 #. TRANSLATORS src/components/PlaylistDetailView.vue:22
 msgid "Edit"
-msgstr ""
+msgstr "Modifier"
 
 msgid "Edit album"
-msgstr ""
+msgstr "Modifier l'album"
 
 msgid "Edit book"
-msgstr ""
+msgstr "Modifier le livre"
 
 msgid "Edit comic"
-msgstr ""
+msgstr "Modifier la BD"
 
 msgid "Edit film"
-msgstr ""
+msgstr "Modifier le film"
 
 msgid "Edit game"
-msgstr ""
+msgstr "Modifier le jeu"
 
 msgid "Edit item"
-msgstr ""
+msgstr "Modifier l'élément"
 
 #. TRANSLATORS src/components/PlaylistDetailView.vue:134
 msgid "Edit playlist"
-msgstr ""
+msgstr "Modifier la playlist"
 
 #. TRANSLATORS src/components/CollectionView.vue:360
 msgid "Edit {item}"
-msgstr ""
+msgstr "Modifier {item}"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:170
 msgid "Enable online recommendations"
-msgstr ""
+msgstr "Activer les recommandations en ligne"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:63
 msgid "Enrich all items (every category)"
-msgstr ""
+msgstr "Enrichir tous les éléments (toutes catégories)"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:85
 msgid "Enrich all un-enriched books"
-msgstr ""
+msgstr "Enrichir tous les livres non enrichis"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:98
 msgid "Enrich all un-enriched comics"
-msgstr ""
+msgstr "Enrichir toutes les BD non enrichies"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:112
 msgid "Enrich all un-enriched films"
-msgstr ""
+msgstr "Enrichir tous les films non enrichis"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:126
 msgid "Enrich all un-enriched games"
-msgstr ""
+msgstr "Enrichir tous les jeux non enrichis"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:140
 msgid "Enrich all un-enriched music"
-msgstr ""
+msgstr "Enrichir toute la musique non enrichie"
 
 #. TRANSLATORS {service} is the name of the online service items are enriched from, such as Discogs or TMDB (src/components/ImportModal.vue:201)
 msgid "Enrich from {service} after importing"
-msgstr ""
+msgstr "Enrichir depuis {service} après l'import"
 
 #. TRANSLATORS: {source} is an online service such as Discogs or TMDB
 msgid "Enrich from {source}"
-msgstr ""
+msgstr "Enrichir depuis {source}"
 
 msgid "Enriched metadata"
-msgstr ""
+msgstr "Métadonnées enrichies"
 
 msgid "Enriched metadata (from all sources)"
-msgstr ""
+msgstr "Métadonnées enrichies (toutes sources)"
 
 #. TRANSLATORS: {provider} is the service the details were fetched from, e.g. Discogs or TMDB
 msgid "Enriched {provider} data"
-msgstr ""
+msgstr "Données {provider} enrichies"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:74
 msgid "Enriches every un-enriched item across every category, using whichever API keys you have configured."
-msgstr ""
+msgstr "Enrichit tous les éléments non enrichis de toutes les catégories, en utilisant les clés API que vous avez configurées."
 
 #. TRANSLATORS {service} is the name of the online service items are enriched from, such as Discogs or TMDB (src/components/ImportModal.vue:285)
 msgid "Enriching from {service}… {done} / {total}"
-msgstr ""
+msgstr "Enrichissement depuis {service}… {done} / {total}"
 
 msgid "Enriching items {done} / {total}"
-msgstr ""
+msgstr "Enrichissement des éléments {done} / {total}"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:62
 msgid "Enriching… {done} / {total}"
-msgstr ""
+msgstr "Enrichissement… {done} / {total}"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:35
 msgid "Enrichment"
-msgstr ""
+msgstr "Enrichissement"
 
 msgid "Enrichment ID"
-msgstr ""
+msgstr "ID d'enrichissement"
 
 #. TRANSLATORS {service} is the name of the online service items are enriched from, such as Discogs or TMDB (src/components/ImportModal.vue:278)
 msgid "Enrichment complete — {done} of %n item enriched from {service}."
 msgid_plural "Enrichment complete — {done} of %n items enriched from {service}."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Enrichissement terminé — {done} sur %n élément enrichi depuis {service}."
+msgstr[1] "Enrichissement terminé — {done} sur %n éléments enrichis depuis {service}."
 
 #. TRANSLATORS src/components/SettingsPanel.vue:53
 msgid "Everything at once"
-msgstr ""
+msgstr "Tout en une fois"
 
 #. TRANSLATORS button that opens the dialog for exporting this collection to a file (src/components/CollectionView.vue:139)
 msgid "Export"
-msgstr ""
+msgstr "Exporter"
 
 msgid "Export book collection"
-msgstr ""
+msgstr "Exporter la collection de livres"
 
 msgid "Export collection"
-msgstr ""
+msgstr "Exporter la collection"
 
 msgid "Export comic collection"
-msgstr ""
+msgstr "Exporter la collection de BD"
 
 msgid "Export entire collection"
-msgstr ""
+msgstr "Exporter toute la collection"
 
 msgid "Export failed"
-msgstr ""
+msgstr "Échec de l'export"
 
 msgid "Export failed — please try again."
-msgstr ""
+msgstr "Échec de l'export — veuillez réessayer."
 
 msgid "Export film collection"
-msgstr ""
+msgstr "Exporter la collection de films"
 
 msgid "Export game collection"
-msgstr ""
+msgstr "Exporter la collection de jeux"
 
 msgid "Export music collection"
-msgstr ""
+msgstr "Exporter la collection de musique"
 
 msgid "Export timed out"
-msgstr ""
+msgstr "L'export a expiré"
 
 msgid "Export took too long — try exporting without enriched/market data."
-msgstr ""
+msgstr "L'export a pris trop de temps — essayez sans les données enrichies ou de marché."
 
 msgid "Failed to add to playlist"
-msgstr ""
+msgstr "Impossible d'ajouter à la playlist"
 
 #. TRANSLATORS: {name} is a key's name, e.g. "Discogs token" or "RAWG key"
 #: src/composables/useTokenSetting.js:75
 msgid "Failed to clear {name}"
-msgstr ""
+msgstr "Impossible d'effacer {name}"
 
 msgid "Failed to create playlist"
-msgstr ""
+msgstr "Impossible de créer la playlist"
 
 msgid "Failed to delete item"
-msgstr ""
+msgstr "Impossible de supprimer l'élément"
 
 msgid "Failed to delete playlist"
-msgstr ""
+msgstr "Impossible de supprimer la playlist"
 
 msgid "Failed to fetch artwork"
-msgstr ""
+msgstr "Impossible de récupérer l'illustration"
 
 msgid "Failed to fetch file from Nextcloud."
-msgstr ""
+msgstr "Impossible de récupérer le fichier depuis Nextcloud."
 
 msgid "Failed to fetch photo"
-msgstr ""
+msgstr "Impossible de récupérer la photo"
 
 msgid "Failed to load playlists"
-msgstr ""
+msgstr "Impossible de charger les playlists"
 
 msgid "Failed to load recent items"
-msgstr ""
+msgstr "Impossible de charger les éléments récents"
 
 msgid "Failed to load settings"
-msgstr ""
+msgstr "Impossible de charger les paramètres"
 
 msgid "Failed to load shares"
-msgstr ""
+msgstr "Impossible de charger les partages"
 
 msgid "Failed to load your collection"
-msgstr ""
+msgstr "Impossible de charger votre collection"
 
 msgid "Failed to parse file."
-msgstr ""
+msgstr "Impossible d'analyser le fichier."
 
 msgid "Failed to remove artwork"
-msgstr ""
+msgstr "Impossible de supprimer l'illustration"
 
 msgid "Failed to remove item from playlist"
-msgstr ""
+msgstr "Impossible de retirer l'élément de la playlist"
 
 msgid "Failed to remove photo {slot}"
-msgstr ""
+msgstr "Impossible de supprimer la photo {slot}"
 
 msgid "Failed to rename playlist"
-msgstr ""
+msgstr "Impossible de renommer la playlist"
 
 msgid "Failed to save item"
-msgstr ""
+msgstr "Impossible d'enregistrer l'élément"
 
 #. TRANSLATORS: {name} is a key's name, e.g. "Discogs token" or "RAWG key"
 #: src/composables/useTokenSetting.js:56
 msgid "Failed to save {name}"
-msgstr ""
+msgstr "Impossible d'enregistrer {name}"
 
 #: src/composables/useTokenSetting.js:58
 msgid "Failed to save."
-msgstr ""
+msgstr "Échec de l'enregistrement."
 
 msgid "Failed to share"
-msgstr ""
+msgstr "Impossible de partager"
 
 msgid "Failed to share."
-msgstr ""
+msgstr "Échec du partage."
 
 msgid "Failed to start enrichment"
-msgstr ""
+msgstr "Impossible de démarrer l'enrichissement"
 
 msgid "Failed to start market rate refresh"
-msgstr ""
+msgstr "Impossible de démarrer l'actualisation des valeurs marchandes"
 
 msgid "Failed to stop sharing"
-msgstr ""
+msgstr "Impossible d'arrêter le partage"
 
 msgid "Failed to unshare"
-msgstr ""
+msgstr "Impossible d'annuler le partage"
 
 msgid "Failed to update playlist"
-msgstr ""
+msgstr "Impossible de mettre à jour la playlist"
 
 msgid "Failed to wipe collection"
-msgstr ""
+msgstr "Impossible d'effacer la collection"
 
 msgid "Failed — check the console."
-msgstr ""
+msgstr "Échec — vérifiez la console."
 
 msgid "Fetch market rate"
-msgstr ""
+msgstr "Récupérer la valeur marchande"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:223
 msgid "Fetch market rates automatically"
-msgstr ""
+msgstr "Récupérer automatiquement les valeurs marchandes"
 
 #. TRANSLATORS {service} is the name of the price service, Discogs or PriceCharting (src/components/ImportModal.vue:215)
 msgid "Fetch market rates from {service} after importing"
-msgstr ""
+msgstr "Récupérer les valeurs marchandes depuis {service} après l'import"
 
 #. TRANSLATORS heading over the settings for looking up market prices (src/components/SettingsPanel.vue:220)
 msgid "Fetching"
-msgstr ""
+msgstr "Récupération"
 
 #. TRANSLATORS src/components/EnrichmentSearch.vue:30
 msgid "Fetching details from {provider}…"
-msgstr ""
+msgstr "Récupération des détails depuis {provider}…"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:50
 msgid "Fetching from {source}…"
-msgstr ""
+msgstr "Récupération depuis {source}…"
 
 #. TRANSLATORS {service} is the name of the price service, Discogs or PriceCharting (src/components/ImportModal.vue:324)
 msgid "Fetching market rates from {service}… {done} / {total}"
-msgstr ""
+msgstr "Récupération des valeurs marchandes depuis {service}… {done} / {total}"
 
 msgid "Fetching market rates {done} / {total}"
-msgstr ""
+msgstr "Récupération des valeurs marchandes {done} / {total}"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:58
 msgid "Fetching price…"
-msgstr ""
+msgstr "Récupération du prix…"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:236
 msgid "Fetching… {done} / {total}"
-msgstr ""
+msgstr "Récupération… {done} / {total}"
 
 msgid "File picker not available."
-msgstr ""
+msgstr "Sélecteur de fichiers indisponible."
 
 #: lib/Controller/ArtworkController.php:267
 #: lib/Controller/PhotoController.php:154 lib/Service/ImportService.php:415
 #: lib/Service/ImportService.php:492
 msgid "File too large (max 10 MB)"
-msgstr ""
+msgstr "Fichier trop volumineux (10 Mo max)"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:36
 msgid "Fill items in with metadata, artwork and descriptions from each category's provider. Every provider except Open Library needs a key, set under API keys."
-msgstr ""
+msgstr "Remplit les éléments avec des métadonnées, des illustrations et des descriptions provenant du fournisseur de chaque catégorie. Tous les fournisseurs sauf Open Library nécessitent une clé, à saisir sous Clés API."
 
 #: lib/Service/ShareService.php:355
 msgid "Film"
-msgstr ""
+msgstr "Film"
 
 msgid "Film A–Z"
-msgstr ""
+msgstr "Film A–Z"
 
 #: src/utils/categoryFormats.js:260
 msgid "Film Title"
-msgstr ""
+msgstr "Titre du film"
 
 msgid "Film Z–A"
-msgstr ""
+msgstr "Film Z–A"
 
 msgid "Film metadata, posters and director info via the {linkStart}TMDB API{linkEnd}."
-msgstr ""
+msgstr "Métadonnées, affiches et informations sur le réalisateur des films via l'{linkStart}API TMDB{linkEnd}."
 
 msgid "Film of the Day"
-msgstr ""
+msgstr "Film du jour"
 
 #: src/utils/categoryFormats.js:15
 msgid "Films"
-msgstr ""
+msgstr "Films"
 
 #. TRANSLATORS src/components/CollectionView.vue:193
 msgid "Filter by genre"
-msgstr ""
+msgstr "Filtrer par genre"
 
 #. TRANSLATORS src/components/CollectionView.vue:175
 msgid "Filter by year"
-msgstr ""
+msgstr "Filtrer par année"
 
 #. TRANSLATORS src/components/CollectionView.vue:169
 msgid "Filters"
-msgstr ""
+msgstr "Filtres"
 
 #: src/utils/categoryFormats.js:183
 msgid "Flexi-disc"
-msgstr ""
+msgstr "Flexi-disc"
 
 #. TRANSLATORS src/components/AddEditModal.vue:71
 #. TRANSLATORS the kind of file to export, CSV or XLSX (src/components/ExportModal.vue:77)
 msgid "Format"
-msgstr ""
+msgstr "Format"
 
 msgid "Format / Platform"
-msgstr ""
+msgstr "Format / Plateforme"
 
 #. TRANSLATORS src/components/CollectionView.vue:62
 msgid "Format A–Z"
-msgstr ""
+msgstr "Format A–Z"
 
 #. TRANSLATORS src/components/CollectionView.vue:65
 msgid "Format Z–A"
-msgstr ""
+msgstr "Format Z–A"
 
 #: lib/Service/ShareService.php:357
 msgid "Game"
-msgstr ""
+msgstr "Jeu"
 
 msgid "Game A–Z"
-msgstr ""
+msgstr "Jeu A–Z"
 
 #: src/utils/categoryFormats.js:274
 msgid "Game Title"
-msgstr ""
+msgstr "Titre du jeu"
 
 msgid "Game Z–A"
-msgstr ""
+msgstr "Jeu Z–A"
 
 msgid "Game metadata and cover art via the {linkStart}RAWG API{linkEnd}."
-msgstr ""
+msgstr "Métadonnées et jaquettes des jeux via l'{linkStart}API RAWG{linkEnd}."
 
 #: lib/Controller/RawgController.php:50
 msgid "Game not found or no RAWG API key configured"
-msgstr ""
+msgstr "Jeu introuvable ou aucune clé API RAWG configurée"
 
 msgid "Game of the Day"
-msgstr ""
+msgstr "Jeu du jour"
 
 #: src/utils/categoryFormats.js:19
 msgid "Games"
-msgstr ""
+msgstr "Jeux"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:225
 msgid "Genres"
-msgstr ""
+msgstr "Genres"
 
 #: src/utils/categoryFormats.js:205
 msgid "Graphic Novel"
-msgstr ""
+msgstr "Roman graphique"
 
 #: src/utils/categoryFormats.js:197
 msgid "Hardcover"
-msgstr ""
+msgstr "Relié"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:17
 msgid "Hide categories you don't use. Hidden categories disappear from the sidebar and the Home view, and won't show up in search. At least one category must remain visible."
-msgstr ""
+msgstr "Masquez les catégories que vous n'utilisez pas. Les catégories masquées disparaissent de la barre latérale et de l'accueil, et n'apparaissent plus dans la recherche. Au moins une catégorie doit rester visible."
 
 #. TRANSLATORS src/App.vue:6
 msgid "Home"
-msgstr ""
+msgstr "Accueil"
 
 #: src/utils/categoryFormats.js:269
 msgid "ISBN"
-msgstr ""
+msgstr "ISBN"
 
 msgid "ISBN not found in Open Library"
-msgstr ""
+msgstr "ISBN introuvable dans Open Library"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:347
 msgid "If you like this…"
-msgstr ""
+msgstr "Si vous aimez…"
 
 #: lib/Controller/ArtworkController.php:294
 #: lib/Controller/PhotoController.php:179
 msgid "Image dimensions too large"
-msgstr ""
+msgstr "Dimensions de l'image trop grandes"
 
 #. TRANSLATORS button that opens the dialog for importing items from a file (src/components/CollectionView.vue:147)
 msgid "Import"
-msgstr ""
+msgstr "Importer"
 
 #. TRANSLATORS src/components/ImportModal.vue:235
 msgid "Import %n row"
 msgid_plural "Import %n rows"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Importer %n ligne"
+msgstr[1] "Importer %n lignes"
 
 #. TRANSLATORS src/components/ImportModal.vue:10
 msgid "Import collection"
-msgstr ""
+msgstr "Importer une collection"
 
 msgid "Import failed."
-msgstr ""
+msgstr "Échec de l'import."
 
 msgid "Import into whose collection?"
-msgstr ""
+msgstr "Importer dans la collection de qui ?"
 
 #. TRANSLATORS src/components/ImportModal.vue:234
 msgid "Importing…"
-msgstr ""
+msgstr "Import…"
 
 #. TRANSLATORS heading over the optional sets of columns to add to the exported file (src/components/ExportModal.vue:98)
 msgid "Include"
-msgstr ""
+msgstr "Inclure"
 
 #: lib/Controller/OpenLibraryController.php:49
 msgid "Invalid ISBN"
-msgstr ""
+msgstr "ISBN invalide"
 
 #: lib/Service/MediaService.php:312
 msgid "Invalid artworkPath."
-msgstr ""
+msgstr "artworkPath invalide."
 
 #: lib/Controller/MediaController.php:170
 #: lib/Controller/MediaController.php:236
 msgid "Invalid category"
-msgstr ""
+msgstr "Catégorie invalide"
 
 #: lib/Controller/MediaController.php:167
 #: lib/Controller/MediaController.php:233
 msgid "Invalid status"
-msgstr ""
+msgstr "Statut invalide"
 
 #: lib/Service/ShareService.php:332
 msgid "Item"
-msgstr ""
+msgstr "Élément"
 
 #. TRANSLATORS: {rail} is the title of the row of suggestions on an item's page, "More from your crate"
 msgid "Items show a \"{rail}\" row, suggesting similar things you already own or want. That's worked out locally from your own collection and needs no setup."
-msgstr ""
+msgstr "Les éléments affichent une rangée « {rail} » qui suggère des choses similaires que vous possédez ou souhaitez déjà. Elle est calculée localement à partir de votre propre collection et ne nécessite aucune configuration."
 
 #. TRANSLATORS src/components/ExportModal.vue:49
 msgid "Items to export"
-msgstr ""
+msgstr "Éléments à exporter"
 
 #. TRANSLATORS src/components/CollectionView.vue:390
 msgid "Jump to section"
-msgstr ""
+msgstr "Aller à la section"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:261
 msgid "Keys are stored on your Nextcloud server and are never shown again once saved. Books need no key — Open Library is open."
-msgstr ""
+msgstr "Les clés sont stockées sur votre serveur Nextcloud et ne sont plus jamais affichées une fois enregistrées. Les livres n'ont pas besoin de clé — Open Library est ouvert."
 
 #. TRANSLATORS: a record label, the company that released the album
 #: src/utils/categoryFormats.js:290
 msgid "Label"
-msgstr ""
+msgstr "Label"
 
 msgid "Last month"
-msgstr ""
+msgstr "Le mois dernier"
 
 msgid "Last week"
-msgstr ""
+msgstr "La semaine dernière"
 
 msgid "Last year"
-msgstr ""
+msgstr "L'année dernière"
 
 #: src/utils/categoryFormats.js:187
 msgid "Lathe Cut"
-msgstr ""
+msgstr "Lathe cut"
 
 #. TRANSLATORS: a share of someone's whole collection
 msgid "Library"
-msgstr ""
+msgstr "Bibliothèque"
 
 #: lib/Service/ShareService.php:113
 msgid "Library already shared with this user."
-msgstr ""
+msgstr "Bibliothèque déjà partagée avec cet utilisateur."
 
 #: src/utils/categoryFormats.js:225
 msgid "Limited Series"
-msgstr ""
+msgstr "Série limitée"
 
 #. TRANSLATORS src/components/CollectionView.vue:96
 msgid "List view"
-msgstr ""
+msgstr "Vue en liste"
 
 #. TRANSLATORS src/components/AddToPlaylistModal.vue:20
 msgid "Loading playlists…"
-msgstr ""
+msgstr "Chargement des playlists…"
 
 #. TRANSLATORS src/components/CollectionView.vue:240
 #. TRANSLATORS src/components/HomeView.vue:10
@@ -1217,252 +1217,252 @@ msgstr ""
 #. TRANSLATORS src/components/SharedHomeView.vue:16
 #. TRANSLATORS src/components/SharedPlaylistsView.vue:13
 msgid "Loading…"
-msgstr ""
+msgstr "Chargement…"
 
 #. TRANSLATORS: button that looks up a book by its ISBN
 msgid "Look up"
-msgstr ""
+msgstr "Rechercher"
 
 msgid "Looking up…"
-msgstr ""
+msgstr "Recherche…"
 
 #. TRANSLATORS market price of the game or comic on its own, without box or extras (src/components/ItemDetailView.vue:186)
 msgid "Loose"
-msgstr ""
+msgstr "Sans boîte"
 
 #. TRANSLATORS: {ignore} is the column-mapping choice "ignore", shown in italics
 msgid "Map your columns to Crate fields. Columns marked {ignore} will be skipped."
-msgstr ""
+msgstr "Associez vos colonnes aux champs Crate. Les colonnes marquées {ignore} seront ignorées."
 
 #. TRANSLATORS src/components/ExportModal.vue:116
 msgid "Market data"
-msgstr ""
+msgstr "Données de marché"
 
 #. TRANSLATORS {service} is the name of the price service, Discogs or PriceCharting (src/components/ImportModal.vue:317)
 msgid "Market rates complete — {done} of %n item priced via {service}."
 msgid_plural "Market rates complete — {done} of %n items priced via {service}."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Valeurs marchandes terminées — {done} sur %n élément évalué via {service}."
+msgstr[1] "Valeurs marchandes terminées — {done} sur %n éléments évalués via {service}."
 
 #. TRANSLATORS src/components/SettingsPanel.vue:181
 msgid "Market values"
-msgstr ""
+msgstr "Valeurs marchandes"
 
 #: src/utils/categoryFormats.js:201
 msgid "Mass Market Paperback"
-msgstr ""
+msgstr "Livre de poche"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:332
 msgid "Members:"
-msgstr ""
+msgstr "Membres :"
 
 msgid "Metadata, artwork, tracklists and artist info via the {linkStart}Discogs API{linkEnd}."
-msgstr ""
+msgstr "Métadonnées, illustrations, listes des pistes et informations sur l'artiste via l'{linkStart}API Discogs{linkEnd}."
 
 #: src/utils/categoryFormats.js:195
 msgid "Microcassette"
-msgstr ""
+msgstr "Microcassette"
 
 #: src/utils/categoryFormats.js:223
 msgid "Mini-Series"
-msgstr ""
+msgstr "Mini-série"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:341
 msgid "More from your crate"
-msgstr ""
+msgstr "Plus de votre Crate"
 
 #. TRANSLATORS src/components/HomeView.vue:108
 msgid "Most Valuable"
-msgstr ""
+msgstr "Les plus précieux"
 
 #: lib/Controller/TmdbController.php:50
 msgid "Movie not found or no TMDB token configured"
-msgstr ""
+msgstr "Film introuvable ou aucun jeton TMDB configuré"
 
 #: lib/Service/ShareService.php:354 src/utils/categoryFormats.js:13
 msgid "Music"
-msgstr ""
+msgstr "Musique"
 
 msgid "Music market values come from Discogs; game and comic prices come from {linkStart}PriceCharting{linkEnd} (paid API — requires a subscription). Both keys live under API keys. Films and books have no market-value source."
-msgstr ""
+msgstr "Les valeurs marchandes de la musique proviennent de Discogs ; les prix des jeux et des BD proviennent de {linkStart}PriceCharting{linkEnd} (API payante — nécessite un abonnement). Les deux clés se trouvent sous Clés API. Les films et les livres n'ont aucune source de valeur marchande."
 
 #. TRANSLATORS src/components/PlaylistDetailView.vue:140
 #. TRANSLATORS src/components/PlaylistsView.vue:104
 msgid "Name"
-msgstr ""
+msgstr "Nom"
 
 #: lib/Controller/PlaylistController.php:140
 #, php-format
 msgid "Name exceeds %s characters"
-msgstr ""
+msgstr "Le nom dépasse %s caractères"
 
 #: lib/Controller/PlaylistController.php:137
 msgid "Name is required"
-msgstr ""
+msgstr "Le nom est requis"
 
 #: src/utils/apiErrors.js:36
 msgid "Network error. Check your connection."
-msgstr ""
+msgstr "Erreur réseau. Vérifiez votre connexion."
 
 #. TRANSLATORS market price of a new, sealed copy (src/components/ItemDetailView.vue:202)
 msgid "New"
-msgstr ""
+msgstr "Neuf"
 
 #. TRANSLATORS src/components/PlaylistsView.vue:15
 #. TRANSLATORS src/components/PlaylistsView.vue:98
 msgid "New playlist"
-msgstr ""
+msgstr "Nouvelle playlist"
 
 #. TRANSLATORS src/components/AddToPlaylistModal.vue:62
 msgid "New playlist name…"
-msgstr ""
+msgstr "Nom de la nouvelle playlist…"
 
 #. TRANSLATORS src/components/CollectionView.vue:29
 msgid "Newest First"
-msgstr ""
+msgstr "Plus récents d'abord"
 
 #. TRANSLATORS src/components/ImportModal.vue:114
 msgid "Next"
-msgstr ""
+msgstr "Suivant"
 
 msgid "Nextcloud file picker is not available."
-msgstr ""
+msgstr "Le sélecteur de fichiers Nextcloud n'est pas disponible."
 
 msgid "No Books items yet."
-msgstr ""
+msgstr "Aucun livre pour l'instant."
 
 msgid "No Collection items yet."
-msgstr ""
+msgstr "Aucun élément dans la collection pour l'instant."
 
 #: src/utils/enrichmentProviders.js:94
 msgid "No ComicVine API key saved — add one in Settings to enable comic search."
-msgstr ""
+msgstr "Aucune clé API ComicVine enregistrée — ajoutez-en une dans Paramètres pour activer la recherche de BD."
 
 #: lib/Service/EnrichmentService.php:235
 msgid "No ComicVine match found. Add a ComicVine API key in Settings."
-msgstr ""
+msgstr "Aucune correspondance ComicVine trouvée. Ajoutez une clé API ComicVine dans Paramètres."
 
 #: lib/Service/EnrichmentService.php:243
 msgid "No ComicVine volume ID available."
-msgstr ""
+msgstr "Aucun ID de volume ComicVine disponible."
 
 msgid "No Comics items yet."
-msgstr ""
+msgstr "Aucune BD pour l'instant."
 
 #: lib/Service/EnrichmentService.php:71 lib/Service/EnrichmentService.php:85
 msgid "No Discogs match found for this item."
-msgstr ""
+msgstr "Aucune correspondance Discogs trouvée pour cet élément."
 
 #: src/utils/enrichmentProviders.js:31
 msgid "No Discogs token saved — add one in Settings to enable search and enrichment."
-msgstr ""
+msgstr "Aucun jeton Discogs enregistré — ajoutez-en un dans Paramètres pour activer la recherche et l'enrichissement."
 
 msgid "No Films items yet."
-msgstr ""
+msgstr "Aucun film pour l'instant."
 
 msgid "No Games items yet."
-msgstr ""
+msgstr "Aucun jeu pour l'instant."
 
 msgid "No Music items yet."
-msgstr ""
+msgstr "Aucun élément de musique pour l'instant."
 
 #: src/utils/enrichmentProviders.js:81
 msgid "No RAWG API key saved — add one in Settings to enable game search."
-msgstr ""
+msgstr "Aucune clé API RAWG enregistrée — ajoutez-en une dans Paramètres pour activer la recherche de jeux."
 
 #: lib/Service/EnrichmentService.php:216
 msgid "No RAWG ID available."
-msgstr ""
+msgstr "Aucun ID RAWG disponible."
 
 #: lib/Service/EnrichmentService.php:209
 msgid "No RAWG match found. Add a RAWG API key in Settings."
-msgstr ""
+msgstr "Aucune correspondance RAWG trouvée. Ajoutez une clé API RAWG dans Paramètres."
 
 #: lib/Service/EnrichmentService.php:131
 msgid "No TMDB ID available."
-msgstr ""
+msgstr "Aucun ID TMDB disponible."
 
 #: lib/Service/EnrichmentService.php:124
 msgid "No TMDB match found. Add a TMDB token in Settings."
-msgstr ""
+msgstr "Aucune correspondance TMDB trouvée. Ajoutez un jeton TMDB dans Paramètres."
 
 #: src/utils/enrichmentProviders.js:43
 msgid "No TMDB token saved — add one in Settings to enable film search."
-msgstr ""
+msgstr "Aucun jeton TMDB enregistré — ajoutez-en un dans Paramètres pour activer la recherche de films."
 
 #: lib/Controller/ArtworkController.php:261
 #: lib/Controller/ImportController.php:65
 #: lib/Controller/ImportController.php:100
 #: lib/Controller/PhotoController.php:149
 msgid "No file uploaded"
-msgstr ""
+msgstr "Aucun fichier téléversé"
 
 #. TRANSLATORS src/components/PlaylistDetailView.vue:81
 msgid "No items in this playlist yet. Open any item and use \"Add to playlist\" to add it here."
-msgstr ""
+msgstr "Aucun élément dans cette playlist pour l'instant. Ouvrez un élément et utilisez « Ajouter à la playlist » pour l'y ajouter."
 
 #. TRANSLATORS src/components/ExportModal.vue:135
 msgid "No items match this selection — the file will contain only a header row."
-msgstr ""
+msgstr "Aucun élément ne correspond à cette sélection — le fichier ne contiendra qu'une ligne d'en-tête."
 
 #: lib/Controller/MediaController.php:506
 msgid "No market value available — this category may have no price source, no match was found, or (for music) the item needs a Discogs ID first."
-msgstr ""
+msgstr "Aucune valeur marchande disponible — cette catégorie n'a peut-être pas de source de prix, aucune correspondance n'a été trouvée ou (pour la musique) l'élément doit d'abord avoir un ID Discogs."
 
 #: lib/Service/EnrichmentService.php:151
 msgid "No match found on Open Library."
-msgstr ""
+msgstr "Aucune correspondance trouvée sur Open Library."
 
 #. TRANSLATORS src/components/SharedPlaylistsView.vue:20
 msgid "No playlists have been shared with you yet."
-msgstr ""
+msgstr "Aucune playlist ne vous a encore été partagée."
 
 #. TRANSLATORS src/components/AddToPlaylistModal.vue:53
 msgid "No playlists yet."
-msgstr ""
+msgstr "Aucune playlist pour l'instant."
 
 #. TRANSLATORS src/components/PlaylistsView.vue:30
 msgid "No playlists yet. Create one to organise your collection."
-msgstr ""
+msgstr "Aucune playlist pour l'instant. Créez-en une pour organiser votre collection."
 
 #: lib/Controller/ExportController.php:76
 msgid "No read access to that collection"
-msgstr ""
+msgstr "Aucun accès en lecture à cette collection"
 
 #. TRANSLATORS src/components/EnrichmentSearch.vue:36
 msgid "No results found."
-msgstr ""
+msgstr "Aucun résultat."
 
 #. TRANSLATORS src/components/UserSearchField.vue:30
 msgid "No users found."
-msgstr ""
+msgstr "Aucun utilisateur trouvé."
 
 #: lib/Controller/ImportController.php:148
 msgid "No write access to that collection"
-msgstr ""
+msgstr "Aucun accès en écriture à cette collection"
 
 #: lib/Service/MediaService.php:208
 msgid "No write access to that collection."
-msgstr ""
+msgstr "Aucun accès en écriture à cette collection."
 
 #. TRANSLATORS: {filters} is the active decade, genre and format filters, e.g. "1990s Rock Vinyl"
 msgid "No {filters} items in your collection."
-msgstr ""
+msgstr "Aucun élément {filters} dans votre collection."
 
 #. TRANSLATORS: {filters} is the active decade, genre and format filters, e.g. "1990s Rock Vinyl"
 msgid "No {filters} items in your wanted list."
-msgstr ""
+msgstr "Aucun élément {filters} dans votre liste de souhaits."
 
 #: lib/Controller/ArtworkController.php:249
 #: lib/Controller/ArtworkController.php:352
 #: lib/Controller/PhotoController.php:134
 #: lib/Controller/PhotoController.php:234
 msgid "Not authenticated"
-msgstr ""
+msgstr "Non authentifié"
 
 #: src/utils/apiErrors.js:31
 msgid "Not authorised for this action."
-msgstr ""
+msgstr "Action non autorisée."
 
 #: lib/Controller/ArtworkController.php:256
 #: lib/Controller/ArtworkController.php:359
@@ -1479,273 +1479,273 @@ msgstr ""
 #: lib/Controller/PlaylistController.php:94
 #: lib/Controller/PlaylistController.php:105
 msgid "Not found"
-msgstr ""
+msgstr "Introuvable"
 
 #: lib/Controller/ExportController.php:63
 msgid "Not logged in"
-msgstr ""
+msgstr "Non connecté"
 
 #. TRANSLATORS: heading for the items that have no star rating
 #. TRANSLATORS the choice that leaves an item without a star rating (src/components/StarRating.vue:59)
 msgid "Not rated"
-msgstr ""
+msgstr "Non noté"
 
 #. TRANSLATORS src/components/AddEditModal.vue:218
 #. TRANSLATORS src/components/ItemDetailView.vue:243
 msgid "Notes"
-msgstr ""
+msgstr "Notes"
 
 #. TRANSLATORS src/components/SharedHomeView.vue:23
 msgid "Nothing has been shared with you yet."
-msgstr ""
+msgstr "Rien ne vous a encore été partagé."
 
 #. TRANSLATORS {category} is a category name, e.g. "Films" (src/components/SharedHomeView.vue:121)
 msgid "Nothing here yet. Open {category} to add the first item."
-msgstr ""
+msgstr "Rien ici pour l'instant. Ouvrez {category} pour ajouter le premier élément."
 
 #. TRANSLATORS src/components/CollectionView.vue:32
 msgid "Oldest First"
-msgstr ""
+msgstr "Plus anciens d'abord"
 
 #: src/utils/categoryFormats.js:227
 msgid "Omnibus"
-msgstr ""
+msgstr "Omnibus"
 
 msgid "One row per album. If you own the same album on multiple formats, add a row for each. A Discogs collection export (CSV) imports as it is."
-msgstr ""
+msgstr "Une ligne par album. Si vous possédez le même album sur plusieurs formats, ajoutez une ligne pour chacun. Un export de collection Discogs (CSV) s'importe tel quel."
 
 msgid "One row per book."
-msgstr ""
+msgstr "Une ligne par livre."
 
 msgid "One row per film. If you own the same film on multiple formats (Blu-ray, DVD, etc.), add a row for each."
-msgstr ""
+msgstr "Une ligne par film. Si vous possédez le même film sur plusieurs formats (Blu-ray, DVD, etc.), ajoutez une ligne pour chacun."
 
 msgid "One row per game. If you own the same game on multiple platforms, add a row for each."
-msgstr ""
+msgstr "Une ligne par jeu. Si vous possédez le même jeu sur plusieurs plateformes, ajoutez une ligne pour chacun."
 
 msgid "One row per issue or volume."
-msgstr ""
+msgstr "Une ligne par numéro ou volume."
 
 #: src/utils/categoryFormats.js:221
 msgid "One-Shot"
-msgstr ""
+msgstr "One-shot"
 
 #. TRANSLATORS heading over the setting that looks up recommendations on online services (src/components/SettingsPanel.vue:164)
 msgid "Online"
-msgstr ""
+msgstr "En ligne"
 
 #. TRANSLATORS src/components/CollectionView.vue:316
 #. TRANSLATORS src/components/MediaCard.vue:9
 msgid "Open {item}"
-msgstr ""
+msgstr "Ouvrir {item}"
 
 #. TRANSLATORS label before the list of columns an import file may also have (src/components/ImportModal.vue:22)
 msgid "Optional:"
-msgstr ""
+msgstr "Facultatif :"
 
 #. TRANSLATORS src/components/AddEditModal.vue:180
 #. TRANSLATORS src/components/ItemDetailView.vue:153
 msgid "Original price"
-msgstr ""
+msgstr "Prix d'origine"
 
 #. TRANSLATORS src/components/ExportModal.vue:124
 msgid "Original price paid"
-msgstr ""
+msgstr "Prix d'achat d'origine"
 
 msgid "Overview"
-msgstr ""
+msgstr "Vue d'ensemble"
 
 #: src/utils/categoryFormats.js:29
 msgid "Owned"
-msgstr ""
+msgstr "Possédé"
 
 #: src/utils/categoryFormats.js:199
 msgid "Paperback"
-msgstr ""
+msgstr "Broché"
 
 msgid "Paste your API key here"
-msgstr ""
+msgstr "Collez votre clé API ici"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:353
 msgid "Permanently delete selected data from your collection. You choose what to wipe in the confirmation dialog. This cannot be undone."
-msgstr ""
+msgstr "Supprime définitivement les données sélectionnées de votre collection. Vous choisissez ce qu'il faut effacer dans la boîte de confirmation. Cette action est irréversible."
 
 #. TRANSLATORS src/components/ItemDetailView.vue:265
 msgid "Photo {number}"
-msgstr ""
+msgstr "Photo {number}"
 
 msgid "Photo {slot} upload failed"
-msgstr ""
+msgstr "Échec du téléversement de la photo {slot}"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:258
 msgid "Photos"
-msgstr ""
+msgstr "Photos"
 
 #. TRANSLATORS: physical film formats, as opposed to digital ones
 #: src/utils/categoryFormats.js:151
 msgid "Physical"
-msgstr ""
+msgstr "Physique"
 
 msgid "Physical media catalogue"
-msgstr ""
+msgstr "Catalogue de médias physiques"
 
 #. TRANSLATORS "Files" is the Nextcloud Files app (src/components/AddEditModal.vue:263)
 #. TRANSLATORS src/components/PhotoSlot.vue:37
 msgid "Pick from Files"
-msgstr ""
+msgstr "Choisir dans Fichiers"
 
 #. TRANSLATORS src/components/ImportModal.vue:87
 msgid "Pick from Nextcloud Files"
-msgstr ""
+msgstr "Choisir dans les fichiers Nextcloud"
 
 #: src/utils/categoryFormats.js:181
 msgid "Picture Disc"
-msgstr ""
+msgstr "Picture disc"
 
 #: lib/Service/ShareService.php:337 lib/Service/ShareService.php:339
 msgid "Playlist"
-msgstr ""
+msgstr "Playlist"
 
 #: lib/Controller/PlaylistController.php:125
 #: lib/Controller/ShareController.php:124
 #: lib/Controller/ShareController.php:136
 msgid "Playlist not found"
-msgstr ""
+msgstr "Playlist introuvable"
 
 #: lib/Controller/PlaylistController.php:115
 msgid "Playlist or item not found"
-msgstr ""
+msgstr "Playlist ou élément introuvable"
 
 #. TRANSLATORS src/App.vue:20
 #. TRANSLATORS src/components/PlaylistsView.vue:6
 msgid "Playlists"
-msgstr ""
+msgstr "Playlists"
 
 msgid "Playlists and shares"
-msgstr ""
+msgstr "Playlists et partages"
 
 msgid "Powers comic enrichment. Get a free API key at {linkStart}comicvine.gamespot.com/api{linkEnd}."
-msgstr ""
+msgstr "Alimente l'enrichissement des BD. Obtenez une clé API gratuite sur {linkStart}comicvine.gamespot.com/api{linkEnd}."
 
 msgid "Powers film enrichment. Generate an API Read Access Token at {linkStart}themoviedb.org/settings/api{linkEnd}."
-msgstr ""
+msgstr "Alimente l'enrichissement des films. Générez un jeton d'accès en lecture API sur {linkStart}themoviedb.org/settings/api{linkEnd}."
 
 msgid "Powers game and comic market values. API access is a paid subscription — see the {linkStart}API documentation{linkEnd} for pricing and details."
-msgstr ""
+msgstr "Alimente les valeurs marchandes des jeux et des BD. L'accès API est un abonnement payant — consultez la {linkStart}documentation API{linkEnd} pour les tarifs et détails."
 
 msgid "Powers game enrichment. Get a free API key at {linkStart}rawg.io/apidocs{linkEnd}."
-msgstr ""
+msgstr "Alimente l'enrichissement des jeux. Obtenez une clé API gratuite sur {linkStart}rawg.io/apidocs{linkEnd}."
 
 msgid "Powers music enrichment and music market values. Generate a personal access token at {linkStart}discogs.com/settings/developers{linkEnd}."
-msgstr ""
+msgstr "Alimente l'enrichissement de la musique et ses valeurs marchandes. Générez un jeton d'accès personnel sur {linkStart}discogs.com/settings/developers{linkEnd}."
 
 #. TRANSLATORS src/components/ExportModal.vue:162
 msgid "Preparing download…"
-msgstr ""
+msgstr "Préparation du téléchargement…"
 
 #. TRANSLATORS src/components/ImportModal.vue:149
 msgid "Preview (first %n row):"
 msgid_plural "Preview (first %n rows):"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Aperçu (première %n ligne) :"
+msgstr[1] "Aperçu (premières %n lignes) :"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:334
 msgid "PriceCharting API key"
-msgstr ""
+msgstr "Clé API PriceCharting"
 
 #: lib/Controller/MediaController.php:522
 msgid "PriceCharting rate limit reached. Try again shortly."
-msgstr ""
+msgstr "Limite de requêtes PriceCharting atteinte. Réessayez dans un instant."
 
 msgid "PriceCharting token"
-msgstr ""
+msgstr "Jeton PriceCharting"
 
 #: src/utils/categoryFormats.js:153
 msgid "Print"
-msgstr ""
+msgstr "Papier"
 
 #: src/utils/categoryFormats.js:268 src/utils/categoryFormats.js:275
 #: src/utils/categoryFormats.js:282
 msgid "Publisher"
-msgstr ""
+msgstr "Éditeur"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:168
 msgid "Purchase and market currencies differ — no gain/loss shown"
-msgstr ""
+msgstr "La devise d'achat et celle du marché diffèrent — gain/perte non affiché"
 
 msgid "Purchase currency"
-msgstr ""
+msgstr "Devise d'achat"
 
 msgid "Purchase price"
-msgstr ""
+msgstr "Prix d'achat"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:300
 msgid "RAWG API key"
-msgstr ""
+msgstr "Clé API RAWG"
 
 msgid "RAWG key"
-msgstr ""
+msgstr "Clé RAWG"
 
 #: src/utils/apiErrors.js:29
 msgid "Rate limit reached. Please wait and try again."
-msgstr ""
+msgstr "Limite de requêtes atteinte. Veuillez patienter et réessayer."
 
 #. TRANSLATORS src/components/AddEditModal.vue:213
 msgid "Rating"
-msgstr ""
+msgstr "Note"
 
 #. TRANSLATORS: an import column holding a star rating, a whole number from 1 to 5
 msgid "Rating (1–5)"
-msgstr ""
+msgstr "Note (1–5)"
 
 #. TRANSLATORS sort by star rating, most stars first; unrated items come last (src/components/CollectionView.vue:54)
 msgid "Rating (Highest)"
-msgstr ""
+msgstr "Note (plus élevée)"
 
 #. TRANSLATORS sort by star rating, fewest stars first; unrated items come last (src/components/CollectionView.vue:58)
 msgid "Rating (Lowest)"
-msgstr ""
+msgstr "Note (plus faible)"
 
 #. TRANSLATORS: fetch the item's details from the online service again
 msgid "Re-enrich"
-msgstr ""
+msgstr "Réenrichir"
 
 #. TRANSLATORS src/components/ShareModal.vue:64
 #. TRANSLATORS src/components/SharedByMeView.vue:42
 msgid "Read-only"
-msgstr ""
+msgstr "Lecture seule"
 
 #. TRANSLATORS src/components/ImportModal.vue:113
 msgid "Reading…"
-msgstr ""
+msgstr "Lecture…"
 
 msgid "Ready to export {strongStart}%n{strongEnd} item."
 msgid_plural "Ready to export {strongStart}%n{strongEnd} items."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Prêt à exporter {strongStart}%n{strongEnd} élément."
+msgstr[1] "Prêt à exporter {strongStart}%n{strongEnd} éléments."
 
 #. TRANSLATORS src/components/HomeView.vue:93
 msgid "Recently Added"
-msgstr ""
+msgstr "Ajoutés récemment"
 
 #. TRANSLATORS src/components/SharedHomeView.vue:88
 msgid "Recently Shared"
-msgstr ""
+msgstr "Partagés récemment"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:158
 msgid "Recommendations"
-msgstr ""
+msgstr "Recommandations"
 
 #: src/utils/categoryFormats.js:191
 msgid "Reel-to-Reel"
-msgstr ""
+msgstr "Bobine à bobine"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:237
 msgid "Refresh all market rates"
-msgstr ""
+msgstr "Actualiser toutes les valeurs marchandes"
 
 msgid "Refresh market rate"
-msgstr ""
+msgstr "Actualiser la valeur marchande"
 
 #. TRANSLATORS button that removes the artwork (src/components/AddEditModal.vue:273)
 #. TRANSLATORS src/components/PhotoSlot.vue:46
@@ -1753,148 +1753,148 @@ msgstr ""
 #. TRANSLATORS src/components/ShareModal.vue:72
 #. TRANSLATORS src/components/settings/TokenField.vue:39
 msgid "Remove"
-msgstr ""
+msgstr "Supprimer"
 
 #. TRANSLATORS button that removes the details fetched from an online service (Discogs, TMDB…) (src/components/ItemDetailView.vue:37)
 msgid "Remove data"
-msgstr ""
+msgstr "Supprimer les données"
 
 #. TRANSLATORS src/components/PlaylistDetailView.vue:122
 msgid "Remove {title} from playlist"
-msgstr ""
+msgstr "Retirer {title} de la playlist"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:54
 msgid "Removing…"
-msgstr ""
+msgstr "Suppression…"
 
 #. TRANSLATORS src/components/PlaylistsView.vue:82
 msgid "Rename"
-msgstr ""
+msgstr "Renommer"
 
 #. TRANSLATORS src/components/PlaylistsView.vue:149
 msgid "Rename playlist"
-msgstr ""
+msgstr "Renommer la playlist"
 
 #. TRANSLATORS src/components/PlaylistsView.vue:79
 msgid "Rename {name}"
-msgstr ""
+msgstr "Renommer {name}"
 
 msgid "Replace"
-msgstr ""
+msgstr "Remplacer"
 
 #. TRANSLATORS src/components/ImportModal.vue:20
 msgid "Required columns:"
-msgstr ""
+msgstr "Colonnes requises :"
 
 #: lib/Service/ImportService.php:1198 lib/Service/ImportService.php:1263
 #: lib/Service/ImportService.php:1274
 #, php-format
 msgid "Row %1$s: %2$s — skipped"
-msgstr ""
+msgstr "Ligne %1$s : %2$s — ignorée"
 
 #: lib/Service/ImportService.php:1170
 #, php-format
 msgid "Row %1$s: unrecognised format \"%2$s\" - skipped"
-msgstr ""
+msgstr "Ligne %1$s : format non reconnu \"%2$s\" - ignorée"
 
 #: lib/Service/ImportService.php:1238
 #, php-format
 msgid "Row %1$s: unrecognised rating \"%2$s\" — imported without a rating"
-msgstr ""
+msgstr "Ligne %1$s : note non reconnue \"%2$s\" — importée sans note"
 
 #: lib/Service/ImportService.php:1224
 #, php-format
 msgid "Row %1$s: unrecognised year \"%2$s\" — imported without a year"
-msgstr ""
+msgstr "Ligne %1$s : année non reconnue \"%2$s\" — importée sans année"
 
 #: lib/Service/ImportService.php:1309
 #, php-format
 msgid "Row %s: could not be saved — skipped"
-msgstr ""
+msgstr "Ligne %s : impossible de l'enregistrer — ignorée"
 
 #: lib/Service/ImportService.php:1154
 #, php-format
 msgid "Row %s: missing Artist or Title — skipped"
-msgstr ""
+msgstr "Ligne %s : artiste ou titre manquant — ignorée"
 
 #: lib/Service/ImportService.php:1160
 #, php-format
 msgid "Row %s: missing Format — skipped"
-msgstr ""
+msgstr "Ligne %s : format manquant — ignorée"
 
 #. TRANSLATORS src/components/PlaylistDetailView.vue:174
 #. TRANSLATORS src/components/PlaylistsView.vue:190
 #. TRANSLATORS src/components/settings/TokenField.vue:31
 msgid "Save"
-msgstr ""
+msgstr "Enregistrer"
 
 msgid "Save changes"
-msgstr ""
+msgstr "Enregistrer les modifications"
 
 #: src/composables/useTokenSetting.js:52
 msgid "Saved!"
-msgstr ""
+msgstr "Enregistré !"
 
 #. TRANSLATORS src/components/PlaylistDetailView.vue:173
 #. TRANSLATORS src/components/PlaylistsView.vue:189
 #. TRANSLATORS src/components/settings/TokenField.vue:30
 msgid "Saving…"
-msgstr ""
+msgstr "Enregistrement…"
 
 #. TRANSLATORS: button that runs the search
 msgid "Search"
-msgstr ""
+msgstr "Rechercher"
 
 #: src/utils/enrichmentProviders.js:93
 msgid "Search ComicVine (series title…)"
-msgstr ""
+msgstr "Rechercher sur ComicVine (titre de série…)"
 
 #: src/utils/enrichmentProviders.js:27
 msgid "Search Discogs (artist, album, barcode…)"
-msgstr ""
+msgstr "Rechercher sur Discogs (artiste, album, code-barres…)"
 
 #: src/utils/enrichmentProviders.js:55
 msgid "Search Open Library (title, author…)"
-msgstr ""
+msgstr "Rechercher sur Open Library (titre, auteur…)"
 
 #: src/utils/enrichmentProviders.js:80
 msgid "Search RAWG (game title…)"
-msgstr ""
+msgstr "Rechercher sur RAWG (titre de jeu…)"
 
 #: src/utils/enrichmentProviders.js:42
 msgid "Search TMDB (film title…)"
-msgstr ""
+msgstr "Rechercher sur TMDB (titre de film…)"
 
 msgid "Search users by name or username…"
-msgstr ""
+msgstr "Rechercher des utilisateurs par nom ou identifiant…"
 
 msgid "Searching…"
-msgstr ""
+msgstr "Recherche…"
 
 msgid "Select CSV or XLSX file"
-msgstr ""
+msgstr "Sélectionner un fichier CSV ou XLSX"
 
 msgid "Select artwork"
-msgstr ""
+msgstr "Sélectionner une illustration"
 
 msgid "Select photo {number}"
-msgstr ""
+msgstr "Sélectionner la photo {number}"
 
 #. TRANSLATORS the empty choice of a dropdown, asking the user to pick a format (src/components/AddEditModal.vue:82)
 msgid "Select…"
-msgstr ""
+msgstr "Sélectionner…"
 
 #: src/utils/categoryFormats.js:281
 msgid "Series / Volume Title"
-msgstr ""
+msgstr "Série / Titre du volume"
 
 #: src/utils/apiErrors.js:33
 msgid "Server error. Please try again."
-msgstr ""
+msgstr "Erreur serveur. Veuillez réessayer."
 
 #. TRANSLATORS src/App.vue:59
 msgid "Settings"
-msgstr ""
+msgstr "Paramètres"
 
 #. TRANSLATORS button that opens the dialog for sharing this collection (src/components/CollectionView.vue:131)
 #. TRANSLATORS src/components/ItemDetailView.vue:71
@@ -1902,589 +1902,589 @@ msgstr ""
 #. TRANSLATORS src/components/ShareCollectionModal.vue:104
 #. TRANSLATORS: verb; heading of the dialog for sharing an item or a playlist with other users
 msgid "Share"
-msgstr ""
+msgstr "Partager"
 
 msgid "Share category"
-msgstr ""
+msgstr "Partager la catégorie"
 
 #. TRANSLATORS src/components/ShareCollectionModal.vue:10
 msgid "Share collection"
-msgstr ""
+msgstr "Partager la collection"
 
 #: lib/Controller/ShareController.php:215
 msgid "Share not found"
-msgstr ""
+msgstr "Partage introuvable"
 
 msgid "Share whole library"
-msgstr ""
+msgstr "Partager toute la bibliothèque"
 
 #. TRANSLATORS src/components/ShareCollectionModal.vue:52
 msgid "Share with"
-msgstr ""
+msgstr "Partager avec"
 
 #. TRANSLATORS src/components/ShareCollectionModal.vue:13
 msgid "Share your whole library or individual categories with another Nextcloud user. Read-only lets them browse; read/write also lets them add and edit items (but not delete them)."
-msgstr ""
+msgstr "Partagez toute votre bibliothèque ou des catégories individuelles avec un autre utilisateur Nextcloud. La lecture seule lui permet de parcourir ; la lecture/écriture lui permet aussi d'ajouter et de modifier des éléments (mais pas de les supprimer)."
 
 #. TRANSLATORS: result shown next to a library or category: the share was created
 msgid "Shared"
-msgstr ""
+msgstr "Partagé"
 
 #. TRANSLATORS src/components/SharedHomeView.vue:141
 msgid "Shared Playlists"
-msgstr ""
+msgstr "Playlists partagées"
 
 #. TRANSLATORS src/App.vue:51
 #. TRANSLATORS src/components/SharedByMeView.vue:5
 msgid "Shared by me"
-msgstr ""
+msgstr "Partagés par moi"
 
 #. TRANSLATORS src/components/MediaCard.vue:34
 msgid "Shared by {name}"
-msgstr ""
+msgstr "Partagé par {name}"
 
 msgid "Shared by {name} · can edit"
-msgstr ""
+msgstr "Partagé par {name} · modification autorisée"
 
 msgid "Shared by {name} · read-only"
-msgstr ""
+msgstr "Partagé par {name} · lecture seule"
 
 #. TRANSLATORS src/components/CollectionView.vue:17
 msgid "Shared by {owner}"
-msgstr ""
+msgstr "Partagé par {owner}"
 
 #. TRANSLATORS src/components/SharedHomeView.vue:53
 msgid "Shared by {user}"
-msgstr ""
+msgstr "Partagé par {user}"
 
 msgid "Shared by {user} · can edit"
-msgstr ""
+msgstr "Partagé par {user} · modification autorisée"
 
 msgid "Shared by {user} · read-only"
-msgstr ""
+msgstr "Partagé par {user} · lecture seule"
 
 #. TRANSLATORS src/components/SharedPlaylistsView.vue:5
 msgid "Shared playlists"
-msgstr ""
+msgstr "Playlists partagées"
 
 #. TRANSLATORS src/components/ShareModal.vue:50
 msgid "Shared with"
-msgstr ""
+msgstr "Partagé avec"
 
 #. TRANSLATORS src/App.vue:26
 #. TRANSLATORS src/components/CollectionView.vue:11
 #. TRANSLATORS src/components/SharedHomeView.vue:8
 msgid "Shared with me"
-msgstr ""
+msgstr "Partagés avec moi"
 
 #. TRANSLATORS src/components/SharedByMeView.vue:36
 msgid "Shared with {user}"
-msgstr ""
+msgstr "Partagé avec {user}"
 
 msgid "Shared with {user}."
-msgstr ""
+msgstr "Partagé avec {user}."
 
 msgid "Sharees can view every item in your collection. Read-only."
-msgstr ""
+msgstr "Les personnes avec qui vous partagez peuvent voir tous les éléments de votre collection. Lecture seule."
 
 msgid "Sharees can view every item in your collection. They can add and edit items, but not delete them."
-msgstr ""
+msgstr "Les personnes avec qui vous partagez peuvent voir tous les éléments de votre collection. Elles peuvent ajouter et modifier des éléments, mais pas les supprimer."
 
 msgid "Sharees can view items in this category. Read-only."
-msgstr ""
+msgstr "Les personnes avec qui vous partagez peuvent voir les éléments de cette catégorie. Lecture seule."
 
 msgid "Sharees can view items in this category. They can add and edit items, but not delete them."
-msgstr ""
+msgstr "Les personnes avec qui vous partagez peuvent voir les éléments de cette catégorie. Elles peuvent ajouter et modifier des éléments, mais pas les supprimer."
 
 #. TRANSLATORS src/components/ShareCollectionModal.vue:103
 msgid "Sharing…"
-msgstr ""
+msgstr "Partage…"
 
 #: src/utils/categoryFormats.js:185
 msgid "Shellac"
-msgstr ""
+msgstr "Shellac"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:126
 msgid "Show all {decade} items"
-msgstr ""
+msgstr "Afficher tous les éléments {decade}"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:113
 msgid "Show all {format} items"
-msgstr ""
+msgstr "Afficher tous les éléments {format}"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:231
 msgid "Show all {genre} items"
-msgstr ""
+msgstr "Afficher tous les éléments {genre}"
 
 #: src/utils/categoryFormats.js:213
 msgid "Single Issue"
-msgstr ""
+msgstr "Fascicule"
 
 #: src/utils/categoryFormats.js:157
 msgid "Single Issues"
-msgstr ""
+msgstr "Fascicules"
 
 #. TRANSLATORS an empty position for an item photo; {number} counts the photo positions 1, 2, 3… (src/components/PhotoSlot.vue:12)
 msgid "Slot {number}"
-msgstr ""
+msgstr "Emplacement {number}"
 
 #. TRANSLATORS src/components/CollectionView.vue:26
 msgid "Sort order"
-msgstr ""
+msgstr "Ordre de tri"
 
 #. TRANSLATORS: a one-off special comic issue
 #: src/utils/categoryFormats.js:219
 msgid "Special"
-msgstr ""
+msgstr "Spécial"
 
 #: lib/Service/ImportService.php:566 lib/Service/ImportService.php:988
 msgid "Spreadsheet contents too large to process"
-msgstr ""
+msgstr "Contenu du tableur trop volumineux à traiter"
 
 #: lib/Service/ImportService.php:560
 msgid "Spreadsheet has too many distinct text values to process"
-msgstr ""
+msgstr "Le tableur contient trop de valeurs textuelles distinctes à traiter"
 
 #: lib/Service/ImportService.php:997
 msgid "Spreadsheet rejected: implausible compression ratio"
-msgstr ""
+msgstr "Tableur refusé : taux de compression invraisemblable"
 
 #: lib/Service/ImportService.php:856
 msgid "Spreadsheet rejected: unexpected document type declaration"
-msgstr ""
+msgstr "Tableur refusé : déclaration de type de document inattendue"
 
 #. TRANSLATORS src/components/AddEditModal.vue:41
 msgid "Status"
-msgstr ""
+msgstr "Statut"
 
 #. TRANSLATORS: {owned} and {wanted} are the values a file's status column takes; they stay in English
 msgid "Status ({owned} / {wanted})"
-msgstr ""
+msgstr "Statut ({owned} / {wanted})"
 
 #. TRANSLATORS src/App.vue:276
 #. TRANSLATORS src/components/SettingsPanel.vue:70
 msgid "Stop"
-msgstr ""
+msgstr "Arrêter"
 
 #. TRANSLATORS src/components/SharedByMeView.vue:51
 msgid "Stop sharing"
-msgstr ""
+msgstr "Arrêter le partage"
 
 #: src/utils/categoryFormats.js:261
 msgid "Studio"
-msgstr ""
+msgstr "Studio"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:283
 msgid "TMDB API Read Access Token"
-msgstr ""
+msgstr "Jeton d'accès en lecture API TMDB"
 
 msgid "TMDB token"
-msgstr ""
+msgstr "Jeton TMDB"
 
 #: src/utils/categoryFormats.js:146
 msgid "Tape"
-msgstr ""
+msgstr "Bande"
 
 #. TRANSLATORS src/components/OwnerPickerModal.vue:13
 msgid "This category is shared with you by several people. Choose whose collection to add to."
-msgstr ""
+msgstr "Cette catégorie est partagée avec vous par plusieurs personnes. Choisissez la collection de qui ajouter."
 
 #: lib/Controller/ArtworkController.php:304
 #: lib/Controller/PhotoController.php:189
 msgid "This image could not be processed. Re-save it as JPEG or PNG and try again."
-msgstr ""
+msgstr "Cette image n'a pas pu être traitée. Enregistrez-la à nouveau en JPEG ou PNG et réessayez."
 
 #. TRANSLATORS src/components/SettingsPanel.vue:377
 msgid "Tick the categories you want to permanently delete. There is no undo."
-msgstr ""
+msgstr "Cochez les catégories à supprimer définitivement. Aucune annulation possible."
 
 #: src/utils/categoryFormats.js:267
 msgid "Title"
-msgstr ""
+msgstr "Titre"
 
 msgid "Title A–Z"
-msgstr ""
+msgstr "Titre A–Z"
 
 msgid "Title Z–A"
-msgstr ""
+msgstr "Titre Z–A"
 
 msgid "Today"
-msgstr ""
+msgstr "Aujourd'hui"
 
 #: lib/Service/ImportService.php:1105
 #, php-format
 msgid "Too many rows (%1$s) — the limit is %2$s rows per import"
-msgstr ""
+msgstr "Trop de lignes (%1$s) — la limite est de %2$s lignes par import"
 
 #: lib/Service/ImportService.php:457 lib/Service/ImportService.php:686
 #, php-format
 msgid "Too many rows — the limit is %s rows per import"
-msgstr ""
+msgstr "Trop de lignes — la limite est de %s lignes par import"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:284
 msgid "Tracklist"
-msgstr ""
+msgstr "Liste des pistes"
 
 #: src/utils/categoryFormats.js:203
 msgid "Trade Paperback"
-msgstr ""
+msgstr "Broché grand format"
 
 #. TRANSLATORS: heading for the items with no year, date added or format
 msgid "Unknown"
-msgstr ""
+msgstr "Inconnu"
 
 #: lib/Service/ShareService.php:419
 msgid "Unknown category."
-msgstr ""
+msgstr "Catégorie inconnue."
 
 #: lib/Service/EnrichmentService.php:57
 #, php-format
 msgid "Unknown category: %s"
-msgstr ""
+msgstr "Catégorie inconnue : %s"
 
 #: lib/Service/ShareService.php:397
 msgid "Unknown permission."
-msgstr ""
+msgstr "Autorisation inconnue."
 
 #: lib/Controller/MediaController.php:403
 #, php-format
 msgid "Unknown wipe scope(s): %s"
-msgstr ""
+msgstr "Portée(s) d'effacement inconnue(s) : %s"
 
 #. TRANSLATORS src/components/ShareModal.vue:69
 msgid "Unshare with {user}"
-msgstr ""
+msgstr "Annuler le partage avec {user}"
 
 #: lib/Controller/ArtworkController.php:276
 #: lib/Controller/PhotoController.php:161
 msgid "Unsupported file type"
-msgstr ""
+msgstr "Type de fichier non pris en charge"
 
 #: lib/Service/ImportService.php:406
 #, php-format
 msgid "Unsupported file type: .%s"
-msgstr ""
+msgstr "Type de fichier non pris en charge : .%s"
 
 #: lib/Controller/MediaController.php:364
 msgid "Unsupported purchasePriceCurrency"
-msgstr ""
+msgstr "purchasePriceCurrency non pris en charge"
 
 msgid "Upload"
-msgstr ""
+msgstr "Téléverser"
 
 #. TRANSLATORS src/components/ImportModal.vue:16
 msgid "Upload a CSV or XLSX file."
-msgstr ""
+msgstr "Téléversez un fichier CSV ou XLSX."
 
 #. TRANSLATORS src/components/AddEditModal.vue:254
 msgid "Upload from computer"
-msgstr ""
+msgstr "Téléverser depuis l'ordinateur"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:212
 msgid "Used for Discogs (music) prices. PriceCharting (games & comics) prices are always in USD."
-msgstr ""
+msgstr "Utilisée pour les prix Discogs (musique). Les prix PriceCharting (jeux et BD) sont toujours en USD."
 
 #: src/composables/useUserSearch.js:56
 msgid "User search failed"
-msgstr ""
+msgstr "Échec de la recherche d'utilisateur"
 
 #. TRANSLATORS sort by market value, most valuable first (src/components/CollectionView.vue:71)
 msgid "Value (Highest)"
-msgstr ""
+msgstr "Valeur (plus élevée)"
 
 #. TRANSLATORS sort by market value, least valuable first (src/components/CollectionView.vue:75)
 msgid "Value (Lowest)"
-msgstr ""
+msgstr "Valeur (plus faible)"
 
 #. TRANSLATORS src/components/HomeView.vue:85
 #. TRANSLATORS src/components/SharedHomeView.vue:76
 msgid "View details"
-msgstr ""
+msgstr "Voir les détails"
 
 #. TRANSLATORS src/components/CollectionView.vue:84
 msgid "View mode"
-msgstr ""
+msgstr "Mode d'affichage"
 
 #: src/utils/categoryFormats.js:144 src/utils/categoryFormats.js:175
 msgid "Vinyl"
-msgstr ""
+msgstr "Vinyle"
 
 #. TRANSLATORS: sort comics by the title of their volume (series)
 msgid "Volume A–Z"
-msgstr ""
+msgstr "Volume A–Z"
 
 #. TRANSLATORS: sort comics by the title of their volume (series)
 msgid "Volume Z–A"
-msgstr ""
+msgstr "Volume Z–A"
 
 #: lib/Controller/ComicVineController.php:50
 msgid "Volume not found or no ComicVine API key configured"
-msgstr ""
+msgstr "Volume introuvable ou aucune clé API ComicVine configurée"
 
 #. TRANSLATORS src/components/CollectionView.vue:121
 #. TRANSLATORS src/components/ExportModal.vue:63
 #: src/utils/categoryFormats.js:29
 msgid "Wanted"
-msgstr ""
+msgstr "Souhaité"
 
 #. TRANSLATORS src/components/ShareCollectionModal.vue:18
 msgid "What to share"
-msgstr ""
+msgstr "Quoi partager"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:226
 msgid "When enabled, opening an item triggers a live price lookup for the applicable categories."
-msgstr ""
+msgstr "Lorsque cette option est activée, l'ouverture d'un élément déclenche une recherche de prix en direct pour les catégories concernées."
 
 #. TRANSLATORS src/components/ShareCollectionModal.vue:24
 #: lib/Service/ShareService.php:342
 msgid "Whole library"
-msgstr ""
+msgstr "Bibliothèque entière"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:373
 msgid "Wipe data"
-msgstr ""
+msgstr "Effacer les données"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:363
 msgid "Wipe data…"
-msgstr ""
+msgstr "Effacer les données…"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:402
 msgid "Wipe selected"
-msgstr ""
+msgstr "Effacer la sélection"
 
 msgid "Wiped: {scopes}."
-msgstr ""
+msgstr "Effacé : {scopes}."
 
 #. TRANSLATORS src/components/SettingsPanel.vue:362
 msgid "Wiping…"
-msgstr ""
+msgstr "Effacement…"
 
 #: lib/Controller/OpenLibraryController.php:66
 msgid "Work not found"
-msgstr ""
+msgstr "Œuvre introuvable"
 
 #: src/utils/categoryFormats.js:280
 msgid "Writer"
-msgstr ""
+msgstr "Scénariste"
 
 msgid "Writer A–Z"
-msgstr ""
+msgstr "Scénariste A–Z"
 
 msgid "Writer Z–A"
-msgstr ""
+msgstr "Scénariste Z–A"
 
 #. TRANSLATORS src/components/AddEditModal.vue:117
 msgid "Year"
-msgstr ""
+msgstr "Année"
 
 #. TRANSLATORS src/components/CollectionView.vue:50
 msgid "Year (Newest)"
-msgstr ""
+msgstr "Année (plus récente)"
 
 #. TRANSLATORS src/components/CollectionView.vue:47
 msgid "Year (Oldest)"
-msgstr ""
+msgstr "Année (plus ancienne)"
 
 msgid "Yesterday"
-msgstr ""
+msgstr "Hier"
 
 #: lib/Activity/Provider.php:62
 #, php-format
 msgid "You added %1$s to your %2$s collection"
-msgstr ""
+msgstr "Vous avez ajouté %1$s à votre collection %2$s"
 
 #: lib/Activity/Provider.php:58
 #, php-format
 msgid "You added {item} to your %s collection"
-msgstr ""
+msgstr "Vous avez ajouté {item} à votre collection %s"
 
 #. TRANSLATORS src/components/ImportModal.vue:298
 msgid "You can safely close this dialog — enrichment will continue in the background."
-msgstr ""
+msgstr "Vous pouvez fermer cette boîte en toute sécurité — l'enrichissement continuera en arrière-plan."
 
 #: lib/Activity/Provider.php:92
 #, php-format
 msgid "You enriched %1$s with metadata"
-msgstr ""
+msgstr "Vous avez enrichi %1$s avec des métadonnées"
 
 #: lib/Activity/Provider.php:88
 msgid "You enriched {item} with metadata"
-msgstr ""
+msgstr "Vous avez enrichi {item} avec des métadonnées"
 
 #. TRANSLATORS src/components/SharedByMeView.vue:20
 msgid "You haven't shared anything yet."
-msgstr ""
+msgstr "Vous n'avez encore rien partagé."
 
 #: lib/Activity/Provider.php:82
 #, php-format
 msgid "You removed %1$s from your %2$s collection"
-msgstr ""
+msgstr "Vous avez retiré %1$s de votre collection %2$s"
 
 #: lib/Activity/Provider.php:78
 #, php-format
 msgid "You removed {item} from your %s collection"
-msgstr ""
+msgstr "Vous avez retiré {item} de votre collection %s"
 
 #: lib/Activity/Provider.php:72
 #, php-format
 msgid "You updated %1$s in your %2$s collection"
-msgstr ""
+msgstr "Vous avez modifié %1$s dans votre collection %2$s"
 
 #: lib/Activity/Provider.php:68
 #, php-format
 msgid "You updated {item} in your %s collection"
-msgstr ""
+msgstr "Vous avez modifié {item} dans votre collection %s"
 
 #. TRANSLATORS src/components/HomeView.vue:15
 msgid "Your collection is empty."
-msgstr ""
+msgstr "Votre collection est vide."
 
 msgid "Your wanted list is empty."
-msgstr ""
+msgstr "Votre liste de souhaits est vide."
 
 msgid "all available enriched fields across every category"
-msgstr ""
+msgstr "tous les champs enrichis disponibles pour toutes les catégories"
 
 #. TRANSLATORS when the market price was fetched; {date} is a date such as "21 Oct 2026" (src/components/ItemDetailView.vue:214)
 msgid "as of {date}"
-msgstr ""
+msgstr "au {date}"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:170
 msgid "currencies differ"
-msgstr ""
+msgstr "devises différentes"
 
 #. TRANSLATORS under the number of rows left out because the item is already in the collection (src/components/ImportModal.vue:251)
 msgid "duplicate skipped"
 msgid_plural "duplicates skipped"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "doublon ignoré"
+msgstr[1] "doublons ignorés"
 
 #. TRANSLATORS src/components/PlaylistsView.vue:109
 msgid "e.g. Road trip vibes"
-msgstr ""
+msgstr "ex. ambiance road trip"
 
 #. TRANSLATORS: an example shown in an empty form field; {example} is a name, title or number such as Pink Floyd
 msgid "e.g. {example}"
-msgstr ""
+msgstr "ex. {example}"
 
 #. TRANSLATORS: a playlist with nothing in it
 #: src/utils/categoryFormats.js:40
 msgid "empty"
-msgstr ""
+msgstr "vide"
 
 msgid "genres and metadata fields"
-msgstr ""
+msgstr "genres et champs de métadonnées"
 
 msgid "genres, country, overview"
-msgstr ""
+msgstr "genres, pays, synopsis"
 
 msgid "genres, country, tracklist, pressing notes, artist bio, members"
-msgstr ""
+msgstr "genres, pays, liste des pistes, notes de pressage, biographie de l'artiste, membres"
 
 msgid "genres, description"
-msgstr ""
+msgstr "genres, description"
 
 msgid "genres, description, author bio"
-msgstr ""
+msgstr "genres, description, biographie de l'auteur"
 
 #. TRANSLATORS: the column-mapping choice that leaves a column out of the import
 msgid "ignore"
-msgstr ""
+msgstr "ignorer"
 
 #. TRANSLATORS under the number of items the import added, which is shown above it (src/components/ImportModal.vue:246)
 msgid "item added"
 msgid_plural "items added"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "élément ajouté"
+msgstr[1] "éléments ajoutés"
 
 #. TRANSLATORS: a playlist holding items from more than one category
 #: src/utils/categoryFormats.js:44
 msgid "mixed"
-msgstr ""
+msgstr "mixte"
 
 #. TRANSLATORS between the file drop zone and the button that picks a file from Nextcloud Files (src/components/ImportModal.vue:75)
 msgid "or"
-msgstr ""
+msgstr "ou"
 
 #: lib/Service/ImportService.php:308
 msgid "purchase price out of range"
-msgstr ""
+msgstr "prix d'achat hors limites"
 
 #: lib/Service/ImportService.php:371
 msgid "purchase price requires a currency"
-msgstr ""
+msgstr "le prix d'achat nécessite une devise"
 
 #: lib/Controller/MediaController.php:357
 msgid "purchasePrice out of range"
-msgstr ""
+msgstr "purchasePrice hors limites"
 
 #: lib/Controller/MediaController.php:361
 msgid "purchasePriceCurrency is required when purchasePrice is set"
-msgstr ""
+msgstr "purchasePriceCurrency est requis lorsque purchasePrice est défini"
 
 #: lib/Controller/MediaController.php:332
 msgid "rating must be a whole number"
-msgstr ""
+msgstr "la note doit être un nombre entier"
 
 #: lib/Controller/MediaController.php:335 lib/Dto/MediaItemData.php:116
 msgid "rating out of range"
-msgstr ""
+msgstr "note hors limites"
 
 #. TRANSLATORS under the number of rows the import could not use (src/components/ImportModal.vue:256)
 msgid "row skipped"
 msgid_plural "rows skipped"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ligne ignorée"
+msgstr[1] "lignes ignorées"
 
 #: lib/Service/ImportService.php:304
 #, php-format
 msgid "unparseable purchase price \"%s\""
-msgstr ""
+msgstr "prix d'achat illisible \"%s\""
 
 #: lib/Service/ImportService.php:374
 #, php-format
 msgid "unsupported purchase currency \"%s\""
-msgstr ""
+msgstr "devise d'achat non prise en charge \"%s\""
 
 #. TRANSLATORS credits the service the suggestions came from, e.g. "via TMDB" (src/components/RecommendationRail.vue:20)
 msgid "via {source}"
-msgstr ""
+msgstr "via {source}"
 
 #: lib/Dto/MediaItemData.php:112
 msgid "year out of range"
-msgstr ""
+msgstr "année hors limites"
 
 #. TRANSLATORS: {count} is what the playlist holds, e.g. "3 films"; {user} is who shared it
 msgid "{count} · by {user}"
-msgstr ""
+msgstr "{count} · par {user}"
 
 #. TRANSLATORS: a decade named by its first year: "1990s" for {decade} = 1990, or "90s" for {decade} = 90
 #: src/utils/genres.js:75
 msgid "{decade}s"
-msgstr ""
+msgstr "années {decade}"
 
 #. TRANSLATORS: {name} is a key's name, e.g. "Discogs token" or "RAWG key"
 #: src/composables/useTokenSetting.js:71
 msgid "{name} removed."
-msgstr ""
+msgstr "{name} supprimé."
 
 msgid "{provider} search failed"
-msgstr ""
+msgstr "Échec de la recherche {provider}"
 
 #. TRANSLATORS {service} is the name of the online service items are enriched from, such as Discogs or TMDB (src/components/ImportModal.vue:306)
 msgid "{service} enrichment skipped — no API key configured."
-msgstr ""
+msgstr "Enrichissement {service} ignoré — aucune clé API configurée."
 
 #. TRANSLATORS: an item's star rating, read out by a screen reader: "4 out of 5 stars"
 #: src/utils/rating.js:26
 msgid "{stars} out of {max} stars"
-msgstr ""
+msgstr "{stars} sur {max} étoiles"
 
 msgid "{strongStart}Do not navigate away from Crate{strongEnd} or the browser tab, or progress will be lost."
-msgstr ""
+msgstr "{strongStart}Ne quittez pas Crate{strongEnd} ni l'onglet du navigateur, sinon la progression sera perdue."
 
 msgid "— not available for books"
-msgstr ""
+msgstr "— non disponible pour les livres"
 
 msgid "— not available for films"
-msgstr ""
+msgstr "— non disponible pour les films"
