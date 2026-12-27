@@ -201,7 +201,7 @@ msgstr "Ajouter à la collection de qui ?"
 
 #. TRANSLATORS src/components/HomeView.vue:20
 msgid "Add your first record"
-msgstr "Ajoutez votre premier disque"
+msgstr "Ajoutez votre premier élément"
 
 #. TRANSLATORS src/components/ImportModal.vue:307
 msgid "Add your key in Settings to enrich artwork and metadata."
@@ -543,7 +543,14 @@ msgid ""
 "Owned vs. wanted, star ratings, playlists, sharing with other Nextcloud users, full CSV and XLSX import / export. There's a native Android companion at https://github.com/megamaced/crate-android.\n"
 "\n"
 "Crate uses Weblate for community translations, with free hosting provided through its Libre plan. Help translate the web and Android apps at https://hosted.weblate.org/projects/crate/."
-msgstr "Crate est un catalogue personnel de médias physiques pour Nextcloud — parcourez et gérez votre musique, vos films, vos livres, vos jeux et vos BD au même endroit, avec tout stocké sur votre propre serveur.\n\nAjoutez des éléments manuellement ou par scan de code-barres. Récupérez automatiquement des métadonnées riches depuis Discogs (musique), TMDB (films), Open Library (livres), RAWG (jeux) et ComicVine (BD). Suivez les valeurs marchandes de Discogs et PriceCharting en regard de ce que vous avez payé à l'origine. Joignez la jaquette ainsi que deux photos personnelles supplémentaires par élément (tickets, notes de pochette, photos du disque).\n\nPossédés et souhaités, notes par étoiles, playlists, partage avec d'autres utilisateurs Nextcloud, import / export complet CSV et XLSX. Une application Android native accompagne le tout : https://github.com/megamaced/crate-android.\n\nCrate utilise Weblate pour les traductions communautaires, avec un hébergement gratuit fourni via son offre Libre. Aidez à traduire les applications web et Android sur https://hosted.weblate.org/projects/crate/."
+msgstr ""
+"Crate est un catalogue personnel de médias physiques pour Nextcloud — parcourez et gérez votre musique, vos films, vos livres, vos jeux et vos BD au même endroit, avec tout stocké sur votre propre serveur.\n"
+"\n"
+"Ajoutez des éléments manuellement ou par scan de code-barres. Récupérez automatiquement des métadonnées riches depuis Discogs (musique), TMDB (films), Open Library (livres), RAWG (jeux) et ComicVine (BD). Suivez les valeurs marchandes de Discogs et PriceCharting en regard de ce que vous avez payé à l'origine. Joignez la jaquette ainsi que deux photos personnelles supplémentaires par élément (tickets, notes de pochette, photos du disque).\n"
+"\n"
+"Possédés et souhaités, notes par étoiles, playlists, partage avec d'autres utilisateurs Nextcloud, import / export complet CSV et XLSX. Une application Android native accompagne le tout : https://github.com/megamaced/crate-android.\n"
+"\n"
+"Crate utilise Weblate pour les traductions communautaires, avec un hébergement gratuit fourni via son offre Libre. Aidez à traduire les applications web et Android sur https://hosted.weblate.org/projects/crate/."
 
 #: lib/Activity/Setting.php:25
 msgid "Crate media collection changes"
