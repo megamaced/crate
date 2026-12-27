@@ -49,8 +49,8 @@ msgstr[1] "%n BD"
 #. TRANSLATORS src/components/ImportModal.vue:280
 msgid "%n could not be matched."
 msgid_plural "%n could not be matched."
-msgstr[0] "%n n'a pas pu être associé."
-msgstr[1] "%n n'ont pas pu être associés."
+msgstr[0] "Aucune correspondance trouvée pour %n élément."
+msgstr[1] "Aucune correspondance trouvée pour %n éléments."
 
 #: src/utils/categoryFormats.js:50
 msgid "%n film"
@@ -67,8 +67,8 @@ msgstr[1] "%n jeux"
 #. TRANSLATORS src/components/ImportModal.vue:319
 msgid "%n had no listing."
 msgid_plural "%n had no listing."
-msgstr[0] "%n n'a pas trouvé d'annonce."
-msgstr[1] "%n n'ont pas trouvé d'annonce."
+msgstr[0] "Aucun prix trouvé pour %n élément."
+msgstr[1] "Aucun prix trouvé pour %n éléments."
 
 #: src/utils/categoryFormats.js:58
 msgid "%n item"
@@ -1241,8 +1241,8 @@ msgstr "Données de marché"
 #. TRANSLATORS {service} is the name of the price service, Discogs or PriceCharting (src/components/ImportModal.vue:317)
 msgid "Market rates complete — {done} of %n item priced via {service}."
 msgid_plural "Market rates complete — {done} of %n items priced via {service}."
-msgstr[0] "Valeurs marchandes terminées — {done} sur %n élément évalué via {service}."
-msgstr[1] "Valeurs marchandes terminées — {done} sur %n éléments évalués via {service}."
+msgstr[0] "Recherche des valeurs marchandes terminée via {service} — {done} sur %n élément traité."
+msgstr[1] "Recherche des valeurs marchandes terminée via {service} — {done} sur %n éléments traités."
 
 #. TRANSLATORS src/components/SettingsPanel.vue:181
 msgid "Market values"
@@ -1447,11 +1447,11 @@ msgstr "Aucun accès en écriture à cette collection."
 
 #. TRANSLATORS: {filters} is the active decade, genre and format filters, e.g. "1990s Rock Vinyl"
 msgid "No {filters} items in your collection."
-msgstr "Aucun élément {filters} dans votre collection."
+msgstr "Aucun élément de votre collection ne correspond aux filtres suivants : {filters}."
 
 #. TRANSLATORS: {filters} is the active decade, genre and format filters, e.g. "1990s Rock Vinyl"
 msgid "No {filters} items in your wanted list."
-msgstr "Aucun élément {filters} dans votre liste de souhaits."
+msgstr "Aucun élément de votre liste de souhaits ne correspond aux filtres suivants : {filters}."
 
 #: lib/Controller/ArtworkController.php:249
 #: lib/Controller/ArtworkController.php:352
@@ -1646,8 +1646,8 @@ msgstr "Préparation du téléchargement…"
 #. TRANSLATORS src/components/ImportModal.vue:149
 msgid "Preview (first %n row):"
 msgid_plural "Preview (first %n rows):"
-msgstr[0] "Aperçu (première %n ligne) :"
-msgstr[1] "Aperçu (premières %n lignes) :"
+msgstr[0] "Aperçu (%n première ligne) :"
+msgstr[1] "Aperçu (%n premières lignes) :"
 
 #. TRANSLATORS src/components/SettingsPanel.vue:334
 msgid "PriceCharting API key"
@@ -1958,10 +1958,10 @@ msgid "Shared by {user}"
 msgstr "Partagé par {user}"
 
 msgid "Shared by {user} · can edit"
-msgstr "Partagé par {user} · modification autorisée"
+msgstr "Partagée par {user} · modification autorisée"
 
 msgid "Shared by {user} · read-only"
-msgstr "Partagé par {user} · lecture seule"
+msgstr "Partagée par {user} · lecture seule"
 
 #. TRANSLATORS src/components/SharedPlaylistsView.vue:5
 msgid "Shared playlists"
@@ -2006,15 +2006,15 @@ msgstr "Shellac"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:126
 msgid "Show all {decade} items"
-msgstr "Afficher tous les éléments {decade}"
+msgstr "Afficher tous les éléments des {decade}"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:113
 msgid "Show all {format} items"
-msgstr "Afficher tous les éléments {format}"
+msgstr "Afficher tous les éléments au format « {format} »"
 
 #. TRANSLATORS src/components/ItemDetailView.vue:231
 msgid "Show all {genre} items"
-msgstr "Afficher tous les éléments {genre}"
+msgstr "Afficher tous les éléments du genre « {genre} »"
 
 #: src/utils/categoryFormats.js:213
 msgid "Single Issue"
@@ -2087,7 +2087,7 @@ msgstr "Bande"
 
 #. TRANSLATORS src/components/OwnerPickerModal.vue:13
 msgid "This category is shared with you by several people. Choose whose collection to add to."
-msgstr "Cette catégorie est partagée avec vous par plusieurs personnes. Choisissez la collection de qui ajouter."
+msgstr "Cette catégorie est partagée avec vous par plusieurs personnes. Choisissez à quelle collection ajouter l'élément."
 
 #: lib/Controller/ArtworkController.php:304
 #: lib/Controller/PhotoController.php:189
@@ -2466,7 +2466,7 @@ msgstr "années {decade}"
 #. TRANSLATORS: {name} is a key's name, e.g. "Discogs token" or "RAWG key"
 #: src/composables/useTokenSetting.js:71
 msgid "{name} removed."
-msgstr "{name} supprimé."
+msgstr "Suppression effectuée : {name}."
 
 msgid "{provider} search failed"
 msgstr "Échec de la recherche {provider}"
