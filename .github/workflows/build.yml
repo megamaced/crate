@@ -28,7 +28,7 @@ jobs:
       # PHPUnit 13 and its sebastian/* dependencies require 8.4, so the dev
       # toolchain only installs there. composer.json's own floor is ^8.2 and is
       # covered by the php-floor job.
-      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # v2
         with:
           php-version: '8.4'
           # gd: the artwork/photo pipeline decodes and re-encodes through it,
@@ -91,7 +91,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # v2
         with:
           php-version: ${{ matrix.php }}
           coverage: none
